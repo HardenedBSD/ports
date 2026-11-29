@@ -17,6 +17,7 @@ IGNORE_i386=	It builds, but cannot be used to build other ports
 
 BUILD_DEPENDS=	sphinx-build:textproc/py-sphinx@${PY_FLAVOR}
 
+# HBSD: Set hardening flags and require gcc
 USE_HARDENING=	retpoline:off
 USE_GCC=	yes
 

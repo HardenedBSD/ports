@@ -11,7 +11,9 @@ WWW=		https://invisible-island.net/ncurses/ncurses-Ada95.html
 LICENSE=	MIT
 LICENSE_FILE=	${WRKSRC}/README
 
+# HBSD: Set hardening flags and require gcc
 USE_HARDENING=	pie:off retpoline:off
+USE_GCC=	yes
 
 BUILD_DEPENDS=	gprbuild>0:devel/gprbuild \
 		gsed:textproc/gsed
@@ -19,7 +21,6 @@ BINARY_ALIAS=	sed=${LOCALBASE}/bin/gsed
 
 USES=		ada gmake ncurses pkgconfig tar:tgz
 
-USE_GCC=	yes
 GNU_CONFIGURE=	yes
 GNU_CONFIGURE_MANPREFIX=${PREFIX}/share
 CONFIGURE_ARGS=	--with-ada-include=${PREFIX}/include/adacurses \

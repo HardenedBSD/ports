@@ -24,9 +24,11 @@ LIB_DEPENDS=	libgmp.so:math/gmp \
 		libmpfr.so:math/mpfr
 RUN_DEPENDS=	${LOCALBASE}/bin/as:devel/binutils
 
+# HBSD: Set hardening flags and require gcc
 USE_HARDENING=  pie:off hardcflags:off
-USES=		bison gettext-runtime gmake iconv libtool localbase tar:xz
 USE_GCC=	13
+
+USES=		bison gettext-runtime gmake iconv libtool localbase tar:xz
 USE_BINUTILS=	yes
 USE_LDCONFIG=	${_TARGLIB}
 

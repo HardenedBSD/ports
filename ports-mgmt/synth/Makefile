@@ -15,6 +15,7 @@ BUILD_DEPENDS=	gprbuild>0:devel/gprbuild \
 		${GPR}/adacurses.gpr:devel/adacurses
 
 USES=		ada elfctl ncurses
+# HBSD: Explicitly mark needing gcc here
 USE_GCC=	yes
 USE_GITHUB=	yes
 GH_ACCOUNT=	jrmarino

@@ -378,7 +378,6 @@
     SUBDIR += libarcus
     SUBDIR += libarms
     SUBDIR += libbgpdump
-    SUBDIR += libcapn
     SUBDIR += libcharon
     SUBDIR += libcloudproviders
     SUBDIR += libcmis
@@ -400,7 +399,6 @@
     SUBDIR += libkgapi
     SUBDIR += libksieve
     SUBDIR += liblinphone
-    SUBDIR += libmaia
     SUBDIR += libmateweather
     SUBDIR += libmaxminddb
     SUBDIR += libmdf
@@ -1239,7 +1237,6 @@
     SUBDIR += rathole
     SUBDIR += rayfish
     SUBDIR += rclone
-    SUBDIR += rclone-browser
     SUBDIR += rdapper
     SUBDIR += rdesktop
     SUBDIR += rdist6
@@ -1497,7 +1494,6 @@
     SUBDIR += rubygem-spamcheck
     SUBDIR += rubygem-stackdriver-core
     SUBDIR += rubygem-stompserver
-    SUBDIR += rubygem-t
     SUBDIR += rubygem-train
     SUBDIR += rubygem-train-core
     SUBDIR += rubygem-train-core-gitlab

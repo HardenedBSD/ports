@@ -585,7 +585,6 @@
     SUBDIR += rblcheck
     SUBDIR += renattach
     SUBDIR += ripmime
-    SUBDIR += rmilter
     SUBDIR += roundcube
     SUBDIR += roundcube-automatic_addressbook
     SUBDIR += roundcube-calendar-kolab
@@ -604,7 +603,6 @@
     SUBDIR += roundcube-veximaccountadmin
     SUBDIR += roundcube-yubikey_auth
     SUBDIR += rspamd
-    SUBDIR += rspamd-devel
     SUBDIR += rss2email3
     SUBDIR += ruby-notmuch
     SUBDIR += rubygem-actionmailbox-gitlab

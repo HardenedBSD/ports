@@ -289,7 +289,6 @@
     SUBDIR += glfw
     SUBDIR += glfw2
     SUBDIR += gliv
-    SUBDIR += glosm
     SUBDIR += glpng
     SUBDIR += glslang
     SUBDIR += glvis
@@ -1295,7 +1294,6 @@
     SUBDIR += upscaler
     SUBDIR += urho3d
     SUBDIR += vapoursynth-fmtconv
-    SUBDIR += vapoursynth-waifu2x-ncnn-vulkan
     SUBDIR += vapoursynth-waifu2x-w2xc
     SUBDIR += variety
     SUBDIR += vcg

@@ -154,8 +154,6 @@
     SUBDIR += idris2
     SUBDIR += inko
     SUBDIR += intercal
-    SUBDIR += io
-    SUBDIR += io-devel
     SUBDIR += itcl
     SUBDIR += itcl4
     SUBDIR += janet
@@ -202,7 +200,6 @@
     SUBDIR += mmix
     SUBDIR += mono
     SUBDIR += mono-basic
-    SUBDIR += mono5.10
     SUBDIR += mono5.20
     SUBDIR += mono6.8
     SUBDIR += mosh
@@ -408,7 +405,6 @@
     SUBDIR += ypsilon
     SUBDIR += zephir
     SUBDIR += zig
-    SUBDIR += zig014
     SUBDIR += zig015
     SUBDIR += zig016
 

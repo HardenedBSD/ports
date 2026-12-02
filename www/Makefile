@@ -160,6 +160,7 @@
     SUBDIR += dolibarr20
     SUBDIR += dolibarr21
     SUBDIR += dolibarr22
+    SUBDIR += dolibarr23
     SUBDIR += domoticz
     SUBDIR += domoticz-devel
     SUBDIR += dooble
@@ -2042,7 +2043,6 @@
     SUBDIR += py-quilt3
     SUBDIR += py-random-user-agent
     SUBDIR += py-readability-lxml
-    SUBDIR += py-recaptcha
     SUBDIR += py-requests
     SUBDIR += py-requests-aws4auth
     SUBDIR += py-requests-cache

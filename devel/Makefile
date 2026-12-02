@@ -5418,8 +5418,8 @@
     SUBDIR += py-lazr.restfulclient
     SUBDIR += py-lazr.uri
     SUBDIR += py-lazy
-    SUBDIR += py-lazy-object-proxy
     SUBDIR += py-lazy-importer
+    SUBDIR += py-lazy-object-proxy
     SUBDIR += py-lazy_imports
     SUBDIR += py-lazy_loader
     SUBDIR += py-lazyarray
@@ -7914,6 +7914,7 @@
     SUBDIR += rubygem-hana
     SUBDIR += rubygem-hansi
     SUBDIR += rubygem-hashdiff
+    SUBDIR += rubygem-hashdiff-gitlab
     SUBDIR += rubygem-hashery
     SUBDIR += rubygem-hashie
     SUBDIR += rubygem-hashie-forbidden_attributes

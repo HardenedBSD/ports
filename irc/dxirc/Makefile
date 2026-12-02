@@ -10,14 +10,9 @@ WWW=		https://www.dxirc.org/
 LICENSE=	GPLv3+
 LICENSE_FILE=	${WRKSRC}/COPYING
 
-<<<<<<< HEAD
 USE_HARDENING=	pie:off
 
-USES=		cmake compiler:c++11-lang gnome pkgconfig xorg
-USE_XORG=	ice sm x11 xext
-=======
 USES=		cmake compiler:c++17-lang localbase:ldflags pkgconfig
->>>>>>> rad/freebsd/main
 
 CMAKE_OFF=	DXIRC_BUILD_TESTS
 

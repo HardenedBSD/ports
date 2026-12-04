@@ -524,6 +524,7 @@
     SUBDIR += cpp2py
     SUBDIR += cppcheck
     SUBDIR += cppcodec
+    SUBDIR += cppcommon
     SUBDIR += cppi
     SUBDIR += cppinsights
     SUBDIR += cpplint
@@ -1111,6 +1112,7 @@
     SUBDIR += isfreedesktop
     SUBDIR += isl
     SUBDIR += ispc
+    SUBDIR += istack-commons-runtime
     SUBDIR += ittapi
     SUBDIR += ivykis
     SUBDIR += jackson-annotations

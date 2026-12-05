@@ -1,5 +1,5 @@
 PORTNAME=	fox
-PORTVERSION=	1.7.91
+PORTVERSION=	1.7.95
 CATEGORIES=	x11-toolkits
 MASTER_SITES=	http://fox-toolkit.org/ftp/ \
 		ftp://ftp.fox-toolkit.org/pub/
@@ -21,11 +21,12 @@ USE_LDCONFIG=	yes
 USE_XORG=	ice sm x11 xcursor xext xfixes xft xi xrandr xrender
 
 GNU_CONFIGURE=	yes
-CONFIGURE_ARGS=	--with-freetype-include="`pkg-config freetype2 --cflags | ${SED} -e 's|^-I||'`" \
+CONFIGURE_ARGS=	--bindir=${PREFIX}/bin/${PORTNAME}-${MAJORVER} \
+		--disable-jp2 \
+		--with-freetype-include="`pkg-config freetype2 --cflags | ${SED} -e 's|^-I||'`" \
 		--with-freetype-library="`pkg-config freetype2 --libs | ${SED} -e 's|^-L||'`" \
 		--with-opengl=yes \
-		--with-xim \
-		--bindir=${PREFIX}/bin/${PORTNAME}-${MAJORVER}
+		--with-xim
 INSTALL_TARGET=	install-strip
 
 USE_HARDENING=	pie:off
@@ -41,9 +42,9 @@ PLIST_SUB=	MAJORVER=${MAJORVER} \
 PORTDOCS=	*
 
 OPTIONS_DEFINE=		CUPS DEBUG DOCS EXAMPLES OPTIMIZED_CFLAGS PROFILE TEST
-OPTIONS_DEFAULT=	JPEG OPENJPEG TIFF WEBP
+OPTIONS_DEFAULT=	JPEG TIFF WEBP
 OPTIONS_GROUP=		IMGFMTS
-OPTIONS_GROUP_IMGFMTS=	JPEG OPENJPEG TIFF WEBP
+OPTIONS_GROUP_IMGFMTS=	JPEG TIFF WEBP
 
 IMGFMTS_DESC=		Image formats
 
@@ -55,10 +56,6 @@ DEBUG_CXXFLAGS_OFF=	-DNDEBUG
 
 JPEG_USES=		jpeg
 JPEG_CONFIGURE_ENABLE=	jpeg
-
-OPENJPEG_LIB_DEPENDS=		libopenjpeg.so:graphics/openjpeg15
-OPENJPEG_CONFIGURE_ENABLE=	jp2
-OPENJPEG_CPPFLAGS=		-I${LOCALBASE}/include/openjpeg-1.5
 
 PROFILE_CONFIGURE_ON=	--with-profiling=gprof
 

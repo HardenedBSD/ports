@@ -1190,6 +1190,7 @@
     SUBDIR += py-tmuxp
     SUBDIR += py-truenas-api-client
     SUBDIR += py-uptime
+    SUBDIR += py-zettarepl
     SUBDIR += py-zfsstat
     SUBDIR += qchroot
     SUBDIR += qdirstat

@@ -423,6 +423,7 @@
     SUBDIR += mediawiki143
     SUBDIR += mediawiki145
     SUBDIR += mediawiki146
+    SUBDIR += mediawiki147
     SUBDIR += mergelog
     SUBDIR += mhonarc
     SUBDIR += micro_httpd

@@ -103,6 +103,7 @@
     SUBDIR += mupen64plus-video-glide64mk2
     SUBDIR += mupen64plus-video-rice
     SUBDIR += mupen64plus-video-z64
+    SUBDIR += mutsu
     SUBDIR += nemu
     SUBDIR += nestopia
     SUBDIR += o2em
@@ -154,6 +155,7 @@
     SUBDIR += tme
     SUBDIR += tnylpo
     SUBDIR += tpm-emulator
+    SUBDIR += tsugaru
     SUBDIR += uae
     SUBDIR += ucon64
     SUBDIR += uconvert

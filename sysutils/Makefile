@@ -123,6 +123,7 @@
     SUBDIR += beats93
     SUBDIR += beats94
     SUBDIR += beats95
+    SUBDIR += beats96
     SUBDIR += bfs
     SUBDIR += bhyve-firmware
     SUBDIR += bhyve-rc
@@ -432,6 +433,7 @@
     SUBDIR += flog
     SUBDIR += flowgger
     SUBDIR += fluent-bit
+    SUBDIR += flyctl
     SUBDIR += fonteditfs
     SUBDIR += foremost
     SUBDIR += fortunelock
@@ -714,6 +716,7 @@
     SUBDIR += logstash93
     SUBDIR += logstash94
     SUBDIR += logstash95
+    SUBDIR += logstash96
     SUBDIR += logtool
     SUBDIR += logwatch
     SUBDIR += loki
@@ -1661,6 +1664,7 @@
     SUBDIR += vbetool
     SUBDIR += vchanger
     SUBDIR += vcp
+    SUBDIR += vector
     SUBDIR += viddy
     SUBDIR += videogen
     SUBDIR += vii

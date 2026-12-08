@@ -22,15 +22,8 @@ USES=		bison cmake compiler:c++11-lib cpe eigen:3 localbase ncurses \
 CPE_VENDOR=	csounds
 USE_GITHUB=	yes
 USE_LDCONFIG=	yes
-<<<<<<< HEAD
-CPE_VENDOR=	csounds
 
 USE_HARDENING=	pie:off relro:off
-
-CONFLICTS_INSTALL=	clearsilver go-cs libextractor outguess
-
-CFLAGS_powerpc=	-maltivec
-=======
 
 CMAKE_ARGS=		-DBUILD_CSOUNDVST:BOOL=OFF \
 			-DBUILD_PD_CLASS:BOOL=OFF \
@@ -38,7 +31,6 @@ CMAKE_ARGS=		-DBUILD_CSOUNDVST:BOOL=OFF \
 			-DPYTHON_MODULE_INSTALL_DIR:PATH="${PYTHONPREFIX_SITELIBDIR}"
 CMAKE_OFF=		BUILD_JAVA_INTERFACE BUILD_TESTS USE_ALSA
 CFLAGS_powerpc=		-maltivec
->>>>>>> rad/freebsd/main
 CFLAGS_powerpcspe=	-DPFFFT_SIMD_DISABLE
 CMAKE_ARGS+=		-DCMAKE_POLICY_VERSION_MINIMUM=3.5 # CMake 4.5 compatibility
 

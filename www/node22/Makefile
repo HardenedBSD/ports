@@ -1,6 +1,7 @@
 PORTNAME=	node
 PORTVERSION=	${NODEJS_PORTVERSION}
 DISTVERSIONPREFIX=	v
+PORTREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	https://nodejs.org/dist/v${PORTVERSION}/
 PKGNAMESUFFIX=	${PORTVERSION:R:R}
@@ -32,8 +33,6 @@ LIB_DEPENDS=	libada.so:devel/libada \
 RUN_DEPENDS=	corepack>=0:www/corepack
 
 USES=		compiler:c++20-lang cpe gmake localbase pkgconfig python:build shebangfix sqlite tar:xz
-CPE_VENDOR=	nodejs
-CPE_PRODUCT=	node.js
 
 MPROTECT_DISABLE=       bin/node
 
@@ -66,6 +65,9 @@ MAKE_ENV=	CC.host="${CCACHE_BIN} ${CC}" \
 REINPLACE_ARGS=	-i ''
 
 CONFLICTS_INSTALL=	node[0-9][0-9]
+
+CPE_VENDOR=	nodejs
+CPE_PRODUCT=	node.js
 
 SHEBANG_FILES=	deps/v8/third_party/inspector_protocol/*.py \
 		deps/v8/tools/*.py \

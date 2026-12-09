@@ -1,6 +1,6 @@
 PORTNAME=	kepubify
 DISTVERSIONPREFIX=	v
-DISTVERSION=	5.0.0
+DISTVERSION=	5.1.0
 CATEGORIES=	textproc converters
 
 MAINTAINER=	fuz@FreeBSD.org

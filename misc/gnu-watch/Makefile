@@ -11,10 +11,16 @@ WWW=		https://gitlab.com/procps-ng/procps/
 
 LICENSE=	GPLv2
 
+<<<<<<< HEAD
 USE_HARDENING=	safestack
 
 USES=		gettext-tools gmake libtool localbase:ldflags \
+=======
+USES=		cpe gettext-tools gmake libtool localbase:ldflags \
+>>>>>>> rad/freebsd/main
 		ncurses pkgconfig tar:xz
+CPE_VENDOR=	procps-ng_project
+CPE_PRODUCT=	procps-ng
 
 GNU_CONFIGURE=	yes
 

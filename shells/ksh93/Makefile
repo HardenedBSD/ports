@@ -25,16 +25,12 @@ WWW=		http://www.kornshell.com/
 
 LICENSE=	EPL
 
-<<<<<<< HEAD
 USE_HARDENING=	pie:off relro:off
 
-USES=		compiler:c11
-=======
 USES=		compiler:c11 cpe
 CPE_VENDOR=	ksh_project
 CPE_PRODUCT=	ksh
 CPE_VERSION=	${DISTVERSION}
->>>>>>> rad/freebsd/main
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	att

@@ -11,16 +11,12 @@ WWW=		https://www.linuxhardware.org/nvclock/
 
 LICENSE=	GPLv2+
 
-<<<<<<< HEAD
 USE_HARDENING=	pie:off relro:off
 
-USES=		gmake
-=======
 USES=		cpe gmake
 CPE_VENDOR=	gentoo
 CPE_VERSION=	0.8
 CPE_UPDATE=	beta4
->>>>>>> rad/freebsd/main
 GNU_CONFIGURE=	yes
 MAKE_ARGS=	mandir=${STAGEDIR}${PREFIX}/share/man
 

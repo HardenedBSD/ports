@@ -2,6 +2,7 @@ PORTNAME=	icedtea-web
 DISTVERSIONPREFIX=	icedtea-web-
 DISTVERSION=		1.8.8-18
 DISTVERSIONSUFFIX=	-ga9557f6d9
+PORTREVISION=	1
 CATEGORIES=	java www
 
 MAINTAINER=	java@FreeBSD.org
@@ -18,16 +19,15 @@ RUN_DEPENDS=	bash:shells/bash
 
 USES=		autoreconf compiler:c++11-lang cpe desktop-file-utils gmake java \
 		pkgconfig shebangfix xorg
+CPE_VENDOR=	icedtea-web_project
 USE_GITHUB=	yes
 GH_ACCOUNT=	AdoptOpenJDK
 GH_PROJECT=	IcedTea-Web
-JAVA_VERSION=	8
+#JAVA_VERSION=	set via PLUGINJAR_VARS
 JAVA_OS=	native
 JAVA_VENDOR=	openjdk
 USE_XORG=	x11
 SHEBANG_FILES=	jrunscript.in shell-launcher/launchers.sh.in
-
-CPE_VENDOR=	icedtea-web_project
 
 GNU_CONFIGURE=	yes
 GNU_CONFIGURE_MANPREFIX=${PREFIX}/share
@@ -48,10 +48,10 @@ CONFIGURE_ENV+=		bashcompdir=${PREFIX}/etc/bash_completion.d
 TEST_TARGET=	check
 
 OPTIONS_DEFINE=	DOCS PLUGIN PLUGINJAR RHINO RUST TAGSOUP
-OPTIONS_DEFAULT=PLUGINJAR RUST
+OPTIONS_DEFAULT=	RUST
 OPTIONS_SUB=	yes
 
-PLUGINJAR_DESC=	Enable plugin.jar for itweb-javaws -html
+PLUGINJAR_DESC=	Enable plugin.jar for itweb-javaws -html (needs jdk8)
 PLUGIN_DESC=	Enable the browser plug-in
 RHINO_DESC=	Add support for Proxy Auto Config files
 RUST_DESC=	Build modern launchers written in Rust
@@ -62,8 +62,8 @@ DOCS_PORTDOCS=		netx
 
 PLUGINJAR_CONFIGURE_ENABLE=	pluginjar
 PLUGINJAR_PORTDOCS=		plugin
-PLUGINJAR_VARS=			java_version=8
-PLUGINJAR_VARS_OFF=		java_version="8 11"
+PLUGINJAR_VARS=			JAVA_VERSION=8
+PLUGINJAR_VARS_OFF=		JAVA_VERSION="8 11"
 
 PLUGIN_IMPLIES=	PLUGINJAR
 PLUGIN_MASTER_SITES=	LOCAL/tobik:npapi

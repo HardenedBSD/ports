@@ -5710,7 +5710,6 @@ devel/cpp-netlib||2026-10-04|Broken for more than a year and upstream is inactiv
 devel/eclipse-titan||2026-10-04|Broken for more than a year in tree
 dns/dog||2026-10-04|Broken for years in tree and upstream is inactive
 games/frogatto||2026-10-04|Broken for than a year in tree
-lang/intel-compute-runtime||2026-10-04|Broken for than a year in tree
 math/xlapack||2026-10-04|Broken for than a year in tree
 net-p2p/libtorrent-rasterbar||2026-10-04|Broken for than a year in tree and no consumers left
 sysutils/twmn||2026-10-04|Broken for more than a year in tree
@@ -5927,3 +5926,4 @@ multimedia/phonon-vlc@qt5||2026-12-09|Unflavorize, Qt5 flavor is not needed anym
 multimedia/phonon-vlc@qt6|multimedia/phonon-vlc|2026-12-09|Unflavorize
 databases/pecl-memcache|databases/php-memcache|2026-12-09|PECL is deprecated. Migrate databases/pecl-memcache to databases/php-memcache
 graphics/openjpeg15|graphics/openjpeg|2026-12-09|Remove obsoleted port. Use graphics/openjpeg instead
+graphics/urho3d||2026-12-10|Has expired: Project was archived upstream on 2023-01-25

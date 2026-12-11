@@ -1077,6 +1077,7 @@
     SUBDIR += powermon
     SUBDIR += pp
     SUBDIR += prips
+    SUBDIR += proc-cli
     SUBDIR += procenv
     SUBDIR += process-viewer
     SUBDIR += procmap

@@ -1,6 +1,6 @@
---- ../nginx-video-thumbextractor-module-e81f850/config.orig	2024-02-22 08:49:55.972829000 -0500
-+++ ../nginx-video-thumbextractor-module-e81f850/config	2024-02-22 08:50:05.036983000 -0500
-@@ -1,9 +1,14 @@
+--- config.orig	2023-01-29 20:32:39 UTC
++++ config
+@@ -1,9 +1,14 @@ ngx_addon_name=ngx_http_video_thumbextractor_module
  ngx_addon_name=ngx_http_video_thumbextractor_module
 -ngx_feature_libs="-lavformat -lavcodec -lavutil -lavfilter -lswscale -lswresample -lpostproc -ljpeg"
 -HTTP_AUX_FILTER_MODULES="$HTTP_AUX_FILTER_MODULES $ngx_addon_name"

@@ -35,6 +35,7 @@
     SUBDIR += bsfilter
     SUBDIR += bsmtp
     SUBDIR += bulk_mailer
+    SUBDIR += bulwark
     SUBDIR += bulwark-lite
     SUBDIR += c-sig
     SUBDIR += claws-mail
@@ -217,6 +218,7 @@
     SUBDIR += mailslurper
     SUBDIR += mailutils
     SUBDIR += mailx
+    SUBDIR += mailyzer
     SUBDIR += mairix
     SUBDIR += mb2md
     SUBDIR += mbar
@@ -794,5 +796,6 @@
     SUBDIR += xmailbox
     SUBDIR += xmailwatcher
     SUBDIR += xpbiff
+    SUBDIR += yarilo
 
 .include <bsd.port.subdir.mk>

@@ -9,13 +9,9 @@ MAINTAINER=	ports@FreeBSD.org
 COMMENT=	Clone of the terminal emulator rxvt modified to support Unicode
 WWW=		https://software.schmorp.de/pkg/rxvt-unicode.html
 
-<<<<<<< HEAD
 USE_HARDENING=	safestack
 
-LICENSE=	GPLv2
-=======
 LICENSE=	GPL-3.0-only
->>>>>>> rad/freebsd/main
 
 BUILD_DEPENDS=	${LOCALBASE}/libdata/pkgconfig/fontconfig.pc:x11-fonts/fontconfig
 LIB_DEPENDS=	libfreetype.so:print/freetype2	\

@@ -616,6 +616,7 @@
     SUBDIR += nginx-module-zstd
     SUBDIR += nginx-naxsi
     SUBDIR += nginx-prometheus-exporter
+    SUBDIR += nginx-proxy-manager
     SUBDIR += nginx-ultimate-bad-bot-blocker
     SUBDIR += nift
     SUBDIR += node

@@ -589,7 +589,7 @@ _pla:*:636:80::0:0:phpLDAPAdmin Owner:/nonexistent:/usr/sbin/nologin
 caldavd:*:639:639::0:0:Caldavd user:/var/db/caldavd:/usr/sbin/nologin
 # free: 640
 monkeysphere:*:641:641::0:0:Monkeysphere User:/var/monkeysphere:/usr/local/bin/bash
-# free: 642
+beszel:*:642:642::0:0:Beszel monitoring hub:/nonexistent:/usr/sbin/nologin
 # free: 643
 # free: 644
 # free: 645
@@ -750,7 +750,7 @@ healthchecks:*:790:790::0:0:Open-source cron and background task monitoring serv
 clickhouse:*:800:800::0:0:ClickHouse Daemon:/var/db/clickhouse:/usr/sbin/nologin
 yarilo:*:801:801::0:0:yarilo mail server:/nonexistent:/usr/sbin/nologin
 languagetool:*:802:802::0:0:LanguageTool HTTP server:/nonexistent:/usr/sbin/nologin
-# free: 803
+nginxpm:*:803:803::0:0:Nginx Proxy Manager:/nonexistent:/usr/sbin/nologin
 # free: 804
 # free: 805
 act_runner:*:806:806::0:0:Act Runner User:/var/db/act_runner:/usr/sbin/nologin

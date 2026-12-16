@@ -1,7 +1,7 @@
 PORTNAME=	Uniq
 PORTVERSION=	0.01
 PORTREVISION=	3
-CATEGORIES=	devel
+CATEGORIES=	devel perl5
 MASTER_SITES=	CPAN
 MASTER_SITE_SUBDIR=	CPAN:SYAMAL
 PKGNAMEPREFIX=	p5-
@@ -10,7 +10,7 @@ MAINTAINER=	ehaupt@FreeBSD.org
 COMMENT=	Perl extension for managing a uniq list of values
 WWW=		https://metacpan.org/release/Uniq
 
-LICENSE=	ART10 GPLv1+
+LICENSE=	Artistic-1.0-Perl GPL-1.0-or-later
 LICENSE_COMB=	dual
 
 USES=		perl5

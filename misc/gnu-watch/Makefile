@@ -9,7 +9,7 @@ MAINTAINER=	ehaupt@FreeBSD.org
 COMMENT=	GNU watch command
 WWW=		https://gitlab.com/procps-ng/procps/
 
-LICENSE=	GPLv2
+LICENSE=	GPL-2.0-only
 
 USE_HARDENING=	safestack
 

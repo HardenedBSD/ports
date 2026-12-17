@@ -76,9 +76,12 @@
     SUBDIR += ccsrch
     SUBDIR += cdxgen
     SUBDIR += certificate_maker
+    SUBDIR += certigo
+    SUBDIR += certimate
     SUBDIR += certmgr
     SUBDIR += certmonger
     SUBDIR += certspotter
+    SUBDIR += certstrap
     SUBDIR += cfssl
     SUBDIR += cfv
     SUBDIR += chaosreader
@@ -394,6 +397,7 @@
     SUBDIR += metasploit
     SUBDIR += mhash
     SUBDIR += mindterm-binary
+    SUBDIR += minica
     SUBDIR += minisign
     SUBDIR += mkcacerts
     SUBDIR += mkcert

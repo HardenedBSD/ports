@@ -2832,6 +2832,7 @@
     SUBDIR += w3m-img
     SUBDIR += w3mir
     SUBDIR += wabt
+    SUBDIR += wabt1041
     SUBDIR += wasm-bindgen-cli
     SUBDIR += wasm-pack
     SUBDIR += wasmtime

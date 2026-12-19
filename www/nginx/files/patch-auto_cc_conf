@@ -1,0 +1,10 @@
+--- auto/cc/conf.orig	2026-12-19 22:11:24 UTC
++++ auto/cc/conf
+@@ -141,6 +141,7 @@ fi
+ 
+ fi
+ 
++NGX_LD_OPT="$NGX_LD_OPT -pie"
+ CFLAGS="$CFLAGS $NGX_CC_OPT"
+ NGX_TEST_LD_OPT="$NGX_LD_OPT"
+ 

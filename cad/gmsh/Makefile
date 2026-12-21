@@ -58,16 +58,9 @@ LIB_DEPENDS_amd64=	libmesquite.so:math/mesquite
 LIB_DEPENDS_powerpc64=	libmesquite.so:math/mesquite
 LIB_DEPENDS_powerpc64le=libmesquite.so:math/mesquite
 
-<<<<<<< HEAD
-USE_GL=		gl glu
-USE_XORG=	ice sm x11 xcursor xext xinerama xfixes xft xrender
-USE_LDCONFIG=	yes
-
 CFLAGS+=	-fPIC
 CXXFLAGS+=	-fPIC
 
-=======
->>>>>>> rad/freebsd/main
 CMAKE_ON=	ENABLE_BUILD_DYNAMIC	\
 		ENABLE_BUILD_SHARED	\
 		ENABLE_SYSTEM_CONTRIB

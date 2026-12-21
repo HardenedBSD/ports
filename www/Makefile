@@ -2177,6 +2177,7 @@
     SUBDIR += restbed
     SUBDIR += restinio
     SUBDIR += retawq
+    SUBDIR += rspack-binding
     SUBDIR += rss-bridge
     SUBDIR += rsskit
     SUBDIR += rssroll

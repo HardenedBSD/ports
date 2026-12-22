@@ -940,6 +940,7 @@
     SUBDIR += py-colour
     SUBDIR += py-colour-science
     SUBDIR += py-contextily
+    SUBDIR += py-datashader
     SUBDIR += py-descartes
     SUBDIR += py-diplib
     SUBDIR += py-dj60-sorl-thumbnail
@@ -973,7 +974,6 @@
     SUBDIR += py-gvgen
     SUBDIR += py-h3
     SUBDIR += py-haishoku
-    SUBDIR += py-hiplot
     SUBDIR += py-hsluv
     SUBDIR += py-imagecodecs
     SUBDIR += py-imageio

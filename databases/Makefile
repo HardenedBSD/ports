@@ -902,7 +902,6 @@
     SUBDIR += py-redis
     SUBDIR += py-redis2
     SUBDIR += py-redis5
-    SUBDIR += py-redis6
     SUBDIR += py-redisvl
     SUBDIR += py-redshift-connector
     SUBDIR += py-rrdtool
@@ -920,7 +919,6 @@
     SUBDIR += py-sqlcipher3
     SUBDIR += py-sqlframe
     SUBDIR += py-sqlglot
-    SUBDIR += py-sqlglot-mypy
     SUBDIR += py-sqlglotc
     SUBDIR += py-sqlite-anyio
     SUBDIR += py-sqlite-fts4
@@ -1158,7 +1156,6 @@
     SUBDIR += rubygem-state_machines-activemodel-gitlab
     SUBDIR += rubygem-state_machines-activerecord
     SUBDIR += rubygem-state_machines-activerecord-gitlab
-    SUBDIR += rubygem-state_machines-activerecord08
     SUBDIR += rubygem-tarantool
     SUBDIR += rubygem-trilogy
     SUBDIR += sabiql

@@ -35,29 +35,14 @@ tiny_PKGNAMESUFFIX=		-tiny
 USES=		autoreconf cpe gmake localbase:ldflags shebangfix tar:xz
 CPE_VENDOR=	git-scm
 
+USE_HARDENING=	cfi safestack
+CFI_OVERRIDE=	-fno-sanitize=cfi-icall
+
 .if ${SUBPORT} == core
 USES+=		ssl
 COMMENT_lite=	(lite flavor)
 COMMENT_tiny=	(tiny flavor)
 
-<<<<<<< HEAD
-USERS=		git_daemon
-GROUPS=		git_daemon
-.endif
-
-SUB_FILES=	pkg-message gitweb.conf
-
-USE_HARDENING=	cfi safestack
-CFI_OVERRIDE=	-fno-sanitize=cfi-icall
-
-GNU_CONFIGURE=	yes
-CPPFLAGS+=	-isystem${LOCALBASE}/include
-LDFLAGS+=	-L${LOCALBASE}/lib
-MAKE_ARGS=	DEVELOPER= NO_RUST=yes NO_TCLTK=yes
-MAKE_ENV+=	V=1
-.if ${SUBPORT} == core
-=======
->>>>>>> rad/freebsd/main
 USE_RC_SUBR=	git_daemon
 .endif
 

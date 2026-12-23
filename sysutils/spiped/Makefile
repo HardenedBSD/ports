@@ -1,6 +1,6 @@
 PORTNAME=	spiped
 PORTVERSION=	1.6.4
-PORTREVISION=	1
+PORTREVISION=	2
 CATEGORIES=	sysutils security
 MASTER_SITES=	http://www.tarsnap.com/spiped/
 
@@ -20,7 +20,11 @@ MAKE_ARGS+=	BINDIR=${STAGEDIR}${PREFIX}/bin
 MAKE_ARGS+=	MAN1DIR=${STAGEDIR}${PREFIX}/share/man/man1
 
 # add -I and -L directories for OpenSSL
+<<<<<<< HEAD
 MAKE_ARGS+=	CFLAGS="-O2 -I${OPENSSLINC} -fPIC"
+=======
+MAKE_ARGS+=	CFLAGS="${CFLAGS} -I${OPENSSLINC}"
+>>>>>>> rad/freebsd/main
 MAKE_ARGS+=	LDADD_EXTRA="-L${OPENSSLLIB}"
 
 PORTDOCS=	BUILDING CHANGELOG COPYRIGHT README.md STYLE

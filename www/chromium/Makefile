@@ -1,6 +1,5 @@
 PORTNAME=	chromium
-PORTVERSION=	159.0.8154.58
-PORTREVISION=	1
+PORTVERSION=	159.0.8154.112
 PULSEMV=	16
 PULSEV=		${PULSEMV}.1
 TSV=		7.0.2
@@ -37,7 +36,7 @@ BUILD_DEPENDS=	bash:shells/bash \
 		flock:sysutils/flock \
 		node:www/node \
 		rustc:lang/rust \
-		tsc:lang/typescript-go \
+		tsc:lang/typescript \
 		vulkan-headers>0:graphics/vulkan-headers \
 		xcb-proto>0:x11/xcb-proto \
 		${LOCALBASE}/include/linux/videodev2.h:multimedia/v4l_compat \

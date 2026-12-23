@@ -19,12 +19,9 @@ USES=		compiler:c11 tar:tgz ssl
 MAKE_ARGS+=	BINDIR=${STAGEDIR}${PREFIX}/bin
 MAKE_ARGS+=	MAN1DIR=${STAGEDIR}${PREFIX}/share/man/man1
 
+# HBSD: Force enable -fPIC
 # add -I and -L directories for OpenSSL
-<<<<<<< HEAD
-MAKE_ARGS+=	CFLAGS="-O2 -I${OPENSSLINC} -fPIC"
-=======
-MAKE_ARGS+=	CFLAGS="${CFLAGS} -I${OPENSSLINC}"
->>>>>>> rad/freebsd/main
+MAKE_ARGS+=	CFLAGS="${CFLAGS} -I${OPENSSLINC} -fPIC"
 MAKE_ARGS+=	LDADD_EXTRA="-L${OPENSSLLIB}"
 
 PORTDOCS=	BUILDING CHANGELOG COPYRIGHT README.md STYLE

@@ -692,7 +692,7 @@ zonemaster:*:736:
 # free: 747
 # free: 748
 # free: 749
-# free: 750
+teranode:*:750:
 supysonic:*:751:
 # free: 752
 # free: 753
@@ -751,7 +751,7 @@ nginxpm:*:803:
 act_runner:*:806:
 bosun:*:807:
 clixon:*:808:
-# free: 809
+gitea-runner:*:809:
 # free: 810
 calibreweb:*:811:
 foreman_proxy:*:812:

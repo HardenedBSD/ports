@@ -897,6 +897,7 @@
     SUBDIR += gitaly
     SUBDIR += gitea-act_runner
     SUBDIR += gitea-cli
+    SUBDIR += gitea-runner
     SUBDIR += gitg
     SUBDIR += github-act-runner
     SUBDIR += github-backup-utils
@@ -916,6 +917,7 @@
     SUBDIR += gitty
     SUBDIR += gitu
     SUBDIR += gitui
+    SUBDIR += gklib
     SUBDIR += glab
     SUBDIR += glab-tui
     SUBDIR += glade
@@ -1649,10 +1651,7 @@
     SUBDIR += llvm-devel
     SUBDIR += llvm-morello
     SUBDIR += llvm12
-    SUBDIR += llvm13
     SUBDIR += llvm14
-    SUBDIR += llvm15
-    SUBDIR += llvm16
     SUBDIR += llvm17
     SUBDIR += llvm18
     SUBDIR += llvm19
@@ -5660,7 +5659,6 @@
     SUBDIR += py-optype
     SUBDIR += py-orca
     SUBDIR += py-ordered-set
-    SUBDIR += py-ordereddict
     SUBDIR += py-orderedmultidict
     SUBDIR += py-orderly-set
     SUBDIR += py-orjson
@@ -9004,8 +9002,6 @@
     SUBDIR += wand-libconfig
     SUBDIR += wandio
     SUBDIR += wasi-compiler-rt
-    SUBDIR += wasi-compiler-rt17
-    SUBDIR += wasi-compiler-rt18
     SUBDIR += wasi-compiler-rt19
     SUBDIR += wasi-compiler-rt20
     SUBDIR += wasi-compiler-rt21
@@ -9013,8 +9009,6 @@
     SUBDIR += wasi-compiler-rt23
     SUBDIR += wasi-libc
     SUBDIR += wasi-libcxx
-    SUBDIR += wasi-libcxx17
-    SUBDIR += wasi-libcxx18
     SUBDIR += wasi-libcxx19
     SUBDIR += wasi-libcxx20
     SUBDIR += wasi-libcxx21

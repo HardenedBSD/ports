@@ -93,6 +93,7 @@
     SUBDIR += rtorrent
     SUBDIR += rtorrent-devel
     SUBDIR += sonarr
+    SUBDIR += teranode
     SUBDIR += torrent-file-editor
     SUBDIR += torrentcheck
     SUBDIR += torrentsniff

@@ -1459,7 +1459,6 @@
     SUBDIR += p5-WebService-GData
     SUBDIR += p5-WebService-Google-Reader
     SUBDIR += p5-WebService-Google-Sets
-    SUBDIR += p5-WebService-IMDB
     SUBDIR += p5-WebService-ISBNDB
     SUBDIR += p5-WebService-MoviePosterDB
     SUBDIR += p5-WebService-MusicBrainz
@@ -1757,7 +1756,6 @@
     SUBDIR += py-django-libsass
     SUBDIR += py-django-markdownx
     SUBDIR += py-django-markwhat
-    SUBDIR += py-django-mezzanine-filebrowser
     SUBDIR += py-django-model-utils
     SUBDIR += py-django-modelcluster
     SUBDIR += py-django-mptt

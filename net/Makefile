@@ -535,6 +535,7 @@
     SUBDIR += nekobox
     SUBDIR += nemesis
     SUBDIR += netatalk4
+    SUBDIR += netavark
     SUBDIR += netcat
     SUBDIR += netcode
     SUBDIR += netdiscover
@@ -1703,7 +1704,6 @@
     SUBDIR += v2ray
     SUBDIR += vde
     SUBDIR += vde2
-    SUBDIR += vether-kmod
     SUBDIR += viamillipede
     SUBDIR += vinagre
     SUBDIR += vino

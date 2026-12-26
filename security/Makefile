@@ -1147,6 +1147,7 @@
     SUBDIR += py-xmlsec
     SUBDIR += py-yara
     SUBDIR += py-yara-python-dex
+    SUBDIR += py-yara-x
     SUBDIR += py-yubikey-manager
     SUBDIR += py-zaproxy
     SUBDIR += py-zkg
@@ -1497,6 +1498,7 @@
     SUBDIR += yafic
     SUBDIR += yapet
     SUBDIR += yara
+    SUBDIR += yara+x
     SUBDIR += yersinia
     SUBDIR += ykclient
     SUBDIR += ykpers

@@ -387,6 +387,7 @@
     SUBDIR += mac-robber
     SUBDIR += mailzu
     SUBDIR += makepasswd
+    SUBDIR += maltego
     SUBDIR += maltrail
     SUBDIR += masscan
     SUBDIR += mate-pam-helper

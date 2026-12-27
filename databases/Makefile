@@ -9,8 +9,10 @@
     SUBDIR += R-cran-cachem
     SUBDIR += R-cran-dbplyr
     SUBDIR += R-cran-dtplyr
+    SUBDIR += R-cran-duckdb
     SUBDIR += R-cran-fastmap
     SUBDIR += R-cran-nanoparquet
+    SUBDIR += R-cran-odbc
     SUBDIR += R-cran-pool
     SUBDIR += R-cran-sqldf
     SUBDIR += WWWdb

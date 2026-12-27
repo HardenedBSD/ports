@@ -322,6 +322,7 @@
     SUBDIR += binaryen
     SUBDIR += bingrep
     SUBDIR += binutils
+    SUBDIR += biome
     SUBDIR += bison
     SUBDIR += bitkeeper
     SUBDIR += bitsery
@@ -854,6 +855,7 @@
     SUBDIR += gflags
     SUBDIR += gfold
     SUBDIR += gh
+    SUBDIR += gh-dash
     SUBDIR += ghgrab
     SUBDIR += ghidra
     SUBDIR += ghostie

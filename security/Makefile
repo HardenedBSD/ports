@@ -63,6 +63,7 @@
     SUBDIR += bsmtrace
     SUBDIR += bsmtrace3
     SUBDIR += bumblebee
+    SUBDIR += burpsuite
     SUBDIR += bzrtp
     SUBDIR += c-siphash
     SUBDIR += ca_root_nss
@@ -1498,7 +1499,7 @@
     SUBDIR += yafic
     SUBDIR += yapet
     SUBDIR += yara
-    SUBDIR += yara+x
+    SUBDIR += yara-x
     SUBDIR += yersinia
     SUBDIR += ykclient
     SUBDIR += ykpers

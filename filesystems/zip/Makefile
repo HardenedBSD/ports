@@ -12,15 +12,11 @@ LICENSE_FILE=	${WRKSRC}/LICENSE
 
 LIB_DEPENDS=	libzip.so:archivers/libzip
 
-<<<<<<< HEAD
 USE_HARDENING=	pie:off
 
-USES=		gmake fuse pkgconfig
-=======
 USES=		compiler:c++11-lang fuse gmake pkgconfig
 
 MAKE_ARGS=	CXXFLAGS="${CXXFLAGS} -std=c++11"
->>>>>>> rad/freebsd/main
 
 PLIST_FILES=	bin/${PORTNAME} share/man/man1/${PORTNAME}.1.gz
 PORTDOCS=	README.md changelog

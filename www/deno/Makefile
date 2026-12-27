@@ -33,15 +33,10 @@ LIB_DEPENDS=	libdbus-1.so:devel/dbus \
 		libzstd.so:archivers/zstd
 RUN_DEPENDS=	${V8_LIBDIR}/libv8.so:lang/v8@uncapped
 
-<<<<<<< HEAD
 MPROTECT_DISABLE=	bin/deno
 
-USES=		cargo cpe gmake llvm:min=21,build localbase:ldflags ninja:build \
-		pkgconfig python:build sqlite
-=======
 USES=		cargo cpe gmake llvm:min=21,build localbase:ldflags pkgconfig \
 		python:build sqlite
->>>>>>> rad/freebsd/main
 USE_GITHUB=	yes
 GH_ACCOUNT=	denoland
 GH_TUPLE=	denoland:deno_lsp_benchdata:a787434:denolsp/tests/bench/testdata/lsp_benchdata \

@@ -1,3 +1,208 @@
+  <vuln vid="e1230674-02ae-11f2-b148-1d8492787921">
+    <topic>Stalwart -- multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>stalwart</name>
+	<range><lt>1.3.2</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The Stalwart project reports:</p>
+	<blockquote cite="https://github.com/stalwartlabs/stalwart/security/advisories">
+	  <ul>
+	    <li>Dynamically registered OAuth clients could obtain full
+	      account access through the device authorization grant
+	      (GHSA-qx64-f4gw-9jmj)</li>
+	    <li>App passwords and API keys created for another account could
+	      exceed the creator's permissions (GHSA-6p4q-wf5r-75hf)</li>
+	    <li>Sieve :replace modifier output is not size-limited, letting
+	      one message exhaust server memory (GHSA-j3p6-prch-jghw)</li>
+	    <li>JMAP creation references are sorted in quadratic time before
+	      the maxObjectsInSet limit is enforced (GHSA-jw6g-wvrf-4x5r)</li>
+	    <li>Sieve notify mailto bypasses maxOutMessages, allowing
+	      unbounded outbound mail from one incoming message
+	      (GHSA-mp2x-c889-x2v7)</li>
+	  </ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-qx64-f4gw-9jmj</url>
+      <url>https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-6p4q-wf5r-75hf</url>
+      <url>https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-j3p6-prch-jghw</url>
+      <url>https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-jw6g-wvrf-4x5r</url>
+      <url>https://github.com/stalwartlabs/stalwart/security/advisories/GHSA-mp2x-c889-x2v7</url>
+      <url>https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2</url>
+    </references>
+    <dates>
+      <discovery>2026-12-21</discovery>
+      <entry>2026-12-28</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="f4cec6a7-02dd-11f2-98c4-04421a04139e">
+    <topic>librelp -- TLS peer name check can be bypassed</topic>
+    <affects>
+      <package>
+	<name>librelp</name>
+	<range><ge>1.1.2</ge><lt>2.0.2</lt></range>
+      </package>
+    </affects>
+    <description>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The librelp project reports:</p>
+	<blockquote cite="https://github.com/rsyslog/librelp/releases/tag/v2.0.2">
+	  <p>librelp 2.0.2 fixes the name check of TLS peers in
+	  tls.authmode "name".  Listeners and clients are affected,
+	  with GnuTLS and with OpenSSL.</p>
+	  <p>tls: a certificate for another name could pass as a
+	  permitted peer.  The common name (CN) was taken from the
+	  first "CN=" text anywhere in the certificate subject, also
+	  from inside another field such as OU or O.  It is now read
+	  from the CN attribute itself.  The attacker needs a
+	  certificate from a CA that librelp trusts and that signs a
+	  subject field chosen by the applicant.</p>
+	  <p>BEHAVIOUR CHANGE: a certificate with more than one CN no
+	  longer matches by CN; a matching DNS name in the certificate
+	  still works.</p>
+	  <p>Workaround for older releases: use tls.authmode
+	  "fingerprint", or a CA that is used only for RELP peers.</p>
+	  <p>tls: malformed DNS names in certificates are rejected.
+	  With GnuTLS, a DNS name with an embedded NUL byte was
+	  compared only up to that byte.  Such certificates are now
+	  rejected, as with OpenSSL.</p>
+	</blockquote>
+      </body>
+    </description>
+    <references>
+      <url>https://github.com/rsyslog/librelp/security/advisories/GHSA-8g48-c54p-7hm7</url>
+      <url>https://github.com/rsyslog/librelp/releases/tag/v2.0.2</url>
+    </references>
+    <dates>
+      <discovery>2026-12-28</discovery>
+      <entry>2026-12-28</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="985d81cf-02a7-11f2-9d40-27699446cf4a">
+    <topic>HotCRP -- multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>hotcrp</name>
+	<range><lt>3.5</lt></range>
+      </package>
+    </affects>
+    <description>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+	<p>Eddie Kohler from HotCRP project reports:</p>
+	<blockquote cite="https://github.com/kohler/hotcrp/security/advisories">
+	  <ul>
+	    <li>Account takeover through password reset email
+	      (GHSA-8hpm-q65w-xpfv)</li>
+	    <li>Unauthorized modifications through missing permission checks
+	      (GHSA-7xrm-6p9c-4wmj)</li>
+	    <li>Authentication bypass in LDAP and OAuth sign-in
+	      (GHSA-hqfx-q434-6rq2)</li>
+	    <li>Escalation to author access by reviewers (CVE-2026-102642)</li>
+	    <li>Cross-site scripting and document termination by script
+	      (GHSA-xfq9-h3px-hv62)</li>
+	    <li>Exposure of users who explicitly request notifications for a
+	      submission (CVE-2026-63491)</li>
+	    <li>Upload API allowed overwriting stored documents
+	      (GHSA-6r22-552m-7pv5)</li>
+	    <li>Denial of service through resource exhaustion
+	      (GHSA-84xx-cv82-jqv8)</li>
+	    <li>Mail tool exposed password reset links and confidential
+	      information (GHSA-9cff-2f8h-5hj3)</li>
+	    <li>Exposure of confidential information through search timing
+	      channels (CVE-2026-102658)</li>
+	    <li>Exposure of decisions, tags, preferences, and review
+	      assignments (GHSA-ghw2-58rh-vw4w)</li>
+	    <li>Exposure of confidential information through missing
+	      visibility checks (GHSA-pwrf-v6wh-9qc5)</li>
+	    <li>Exposure of reviewer identities, author identities, and review
+	      contents (GHSA-v2fv-53cr-7w9v)</li>
+	    <li>Exposure of commenter identities on anonymous comments
+	      (CVE-2026-55493)</li>
+	  </ul>
+	</blockquote>
+      </body>
+    </description>
+    <references>
+      <cvename>CVE-2026-102642</cvename>
+      <cvename>CVE-2026-102658</cvename>
+      <cvename>CVE-2026-55493</cvename>
+      <cvename>CVE-2026-63491</cvename>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-4v58-pj7j-xc8j</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-6r22-552m-7pv5</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-7xrm-6p9c-4wmj</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-84xx-cv82-jqv8</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-8hpm-q65w-xpfv</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-9cff-2f8h-5hj3</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-fr3q-pp37-9wcg</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-ghw2-58rh-vw4w</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-hqfx-q434-6rq2</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-pwrf-v6wh-9qc5</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-v2fv-53cr-7w9v</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-v8jx-vq6p-jq52</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-x3g6-4c5h-7p29</url>
+      <url>https://github.com/kohler/hotcrp/security/advisories/GHSA-xfq9-h3px-hv62</url>
+    </references>
+    <dates>
+      <discovery>2026-06-26</discovery>
+      <entry>2026-12-28</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="504ed43d-02af-11f2-8930-901b0e13f1a0">
+    <topic>DjVuLibre -- multiple vulnerabilities</topic>
+    <affects>
+    <package>
+	<name>djvulibre</name>
+	<range><lt>3.5.30_2</lt></range>
+    </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>djvu reports:</p>
+	<blockquote cite="https://sourceforge.net/p/djvu/bugs/372/">
+	  <p>DjVuLibre contains an uncontrolled recursion vulnerability in
+	  DjVuDocument::process_threqs() that allows attackers to crash
+	  applications by supplying a corrupt TH44 thumbnail chunk. Attackers
+	  can trick users into opening or browsing a folder containing a crafted
+	  .djvu file, exhausting the stack and crashing viewers or thumbnailers
+	  like evince-thumbnailer.</p>
+	</blockquote>
+	<blockquote cite="https://sourceforge.net/p/djvu/bugs/373/">
+	  <p>DjVuLibre contains an infinite loop vulnerability in
+	  DjVuMessageLite::InsertArg() that allows attackers to cause denial of
+	  service via crafted DjVu files. Attackers can embed an INCL chunk
+	  naming a missing component containing "%0!", causing ddjvuapi-based
+	  viewers and thumbnailers to hang at 100% CPU.</p>
+	  <p>DjVuLibre contains an infinite loop vulnerability in
+	  GURL::beautify_path() in libdjvu/GURL.cpp that allows attackers to
+	  cause denial of service via crafted paths. Attackers can supply a
+	  DjVu file whose NDIR chunk contains repeated "../" components,
+	  hanging ddjvuapi-based viewers and thumbnailers at 100% CPU when
+	  opened.</p>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <cvename>CVE-2026-145798</cvename>
+      <cvename>CVE-2026-145799</cvename>
+      <cvename>CVE-2026-146832</cvename>
+      <url>https://cveawg.mitre.org/api/cve/CVE-2026-145798</url>
+      <url>https://cveawg.mitre.org/api/cve/CVE-2026-145799</url>
+      <url>https://cveawg.mitre.org/api/cve/CVE-2026-146832</url>
+    </references>
+    <dates>
+      <discovery>2026-12-06</discovery>
+      <entry>2026-12-28</entry>
+    </dates>
+  </vuln>
+
   <vuln vid="88ceb36f-f726-11f1-aff8-901b0edee044">
     <topic>py-strawberry-graphql -- Multiple vulnerabilities</topic>
     <affects>

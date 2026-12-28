@@ -161,6 +161,7 @@
     SUBDIR += evilginx2
     SUBDIR += expiretable
     SUBDIR += exploit-pattern
+    SUBDIR += exploitdb
     SUBDIR += fakeident
     SUBDIR += fakeroot
     SUBDIR += farmhash
@@ -408,6 +409,8 @@
     SUBDIR += modsecurity3-nginx
     SUBDIR += monkeysphere
     SUBDIR += monocypher
+    SUBDIR += mullvad-vpn
+    SUBDIR += mullvad-vpn-gui
     SUBDIR += munge
     SUBDIR += n2n
     SUBDIR += naabu

@@ -3385,6 +3385,7 @@
     SUBDIR += p5-Params-Check
     SUBDIR += p5-Params-Classify
     SUBDIR += p5-Params-Coerce
+    SUBDIR += p5-Params-SomeUtil
     SUBDIR += p5-Params-Util
     SUBDIR += p5-Params-Validate
     SUBDIR += p5-Params-Validate-Dependencies
@@ -7612,6 +7613,7 @@
     SUBDIR += rubygem-cucumber-ci-environment13
     SUBDIR += rubygem-cucumber-core
     SUBDIR += rubygem-cucumber-core16
+    SUBDIR += rubygem-cucumber-core20
     SUBDIR += rubygem-cucumber-cucumber-expressions
     SUBDIR += rubygem-cucumber-cucumber-expressions19
     SUBDIR += rubygem-cucumber-messages
@@ -7899,6 +7901,7 @@
     SUBDIR += rubygem-guess_html_encoding
     SUBDIR += rubygem-gvltools
     SUBDIR += rubygem-gyoku
+    SUBDIR += rubygem-gyoku-gitlab
     SUBDIR += rubygem-hamster
     SUBDIR += rubygem-hana
     SUBDIR += rubygem-hansi

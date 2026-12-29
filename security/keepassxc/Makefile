@@ -22,7 +22,6 @@ LIB_DEPENDS=	libbotan-3.so:security/botan3 \
 		libqrencode.so:graphics/libqrencode \
 		libxkbcommon.so:x11/libxkbcommon
 
-<<<<<<< HEAD
 USE_HARDENING=	safestack
 
 PAGEEXEC_DISABLE=	bin/keepassxc
@@ -32,12 +31,8 @@ FLAVORS=	default lite
 FLAVOR?=	${FLAVORS:[1]}
 lite_PKGNAMESUFFIX=	-lite
 
-USES=		cmake compiler:c++17-lang cpe desktop-file-utils minizip \
-		pkgconfig qt:5 readline shared-mime-info tar:xz xorg
-=======
 USES=		cmake compiler:c++20-lang cpe desktop-file-utils minizip \
 		pkgconfig qt:6 readline shared-mime-info tar:xz xorg
->>>>>>> rad/freebsd/main
 
 USE_QT=		base svg tools:build
 USE_XORG=	x11 xi xtst
@@ -48,22 +43,15 @@ CONFLICTS_INSTALL=	keepassx keepassx-0.* keepassx2 keepassxc276
 
 WRKSRC=		${WRKDIR}/${DISTNAME:S/-src//}
 
-<<<<<<< HEAD
-OPTIONS_DEFINE=		AUTOTYPE BROWSER FDOSECRETS KEESHARE NETWORKING \
-			PASSKEYS SSHAGENT TEST YUBIKEY
-OPTIONS_DEFAULT=	AUTOTYPE BROWSER FDOSECRETS KEESHARE NETWORKING \
-			PASSKEYS SSHAGENT
-.if ${FLAVOR:U} == lite
-OPTIONS_EXCLUDE:=	AUTOTYPE BROWSER FDOSECRETS KEESHARE NETWORKING SSHAGENT
-.endif
-
-OPTIONS_EXCLUDE_FreeBSD_13=	YUBIKEY
-OPTIONS_EXCLUDE_FreeBSD_14=	YUBIKEY
-=======
 OPTIONS_DEFINE=		BROWSER FDOSECRETS NETWORKING SSHAGENT TEST
 OPTIONS_DEFAULT=	BROWSER FDOSECRETS NETWORKING SSHAGENT
->>>>>>> rad/freebsd/main
+
 OPTIONS_SUB=		yes
+
+# HBSD: Remove certain options for the -lite flavor
+.if ${FLAVOR:U} == lite
+OPTIONS_EXCLUDE:=	BROWSER FDOSECRETS NETWORKING SSHAGENT TEST
+.endif
 
 BROWSER_DESC=		Browser integration and passkeys with KeePassXC-Browser
 FDOSECRETS_DESC=	freedesktop.org secrets service support

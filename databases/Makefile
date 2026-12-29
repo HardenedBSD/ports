@@ -971,7 +971,6 @@
     SUBDIR += redis74
     SUBDIR += redis810
     SUBDIR += redis82
-    SUBDIR += redis84
     SUBDIR += redis86
     SUBDIR += redis88
     SUBDIR += redis_exporter

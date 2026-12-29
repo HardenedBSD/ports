@@ -570,6 +570,7 @@
     SUBDIR += octave-forge
     SUBDIR += octave-forge-actuarial
     SUBDIR += octave-forge-apa
+    SUBDIR += octave-forge-appliance-cost
     SUBDIR += octave-forge-audio
     SUBDIR += octave-forge-automatic-differentiation
     SUBDIR += octave-forge-base
@@ -577,6 +578,7 @@
     SUBDIR += octave-forge-bioinfo
     SUBDIR += octave-forge-biosig
     SUBDIR += octave-forge-bsltl
+    SUBDIR += octave-forge-camp-battery
     SUBDIR += octave-forge-cfitsio
     SUBDIR += octave-forge-cgi
     SUBDIR += octave-forge-chartjs
@@ -609,6 +611,7 @@
     SUBDIR += octave-forge-fuzzy-logic-toolkit
     SUBDIR += octave-forge-fxp
     SUBDIR += octave-forge-ga
+    SUBDIR += octave-forge-garden-volume
     SUBDIR += octave-forge-general
     SUBDIR += octave-forge-generate_html
     SUBDIR += octave-forge-geographiclib
@@ -727,6 +730,7 @@
     SUBDIR += octave-forge-video
     SUBDIR += octave-forge-vrml
     SUBDIR += octave-forge-websockets
+    SUBDIR += octave-forge-workshop-units
     SUBDIR += octave-forge-zenity
     SUBDIR += octave-forge-zeromq
     SUBDIR += octomap
@@ -1290,7 +1294,6 @@
     SUBDIR += snns
     SUBDIR += solitaire
     SUBDIR += sound-of-sorting
-    SUBDIR += spar
     SUBDIR += spblas
     SUBDIR += spectra
     SUBDIR += speedcrunch

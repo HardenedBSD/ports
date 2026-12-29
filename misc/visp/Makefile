@@ -1,6 +1,6 @@
 PORTNAME=	visp
 DISTVERSION=	3.7.0
-PORTREVISION=	8
+PORTREVISION=	10
 CATEGORIES=	misc
 MASTER_SITES=	https://visp-doc.inria.fr/download/releases/
 

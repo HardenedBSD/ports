@@ -6583,6 +6583,7 @@
     SUBDIR += py-xarray
     SUBDIR += py-xarray-einstats
     SUBDIR += py-xarray-simlab
+    SUBDIR += py-xarray-spatial
     SUBDIR += py-xasm
     SUBDIR += py-xattr
     SUBDIR += py-xdg-user-dirs
@@ -7143,6 +7144,7 @@
     SUBDIR += rubygem-aws-sdk-kinesisvideomedia
     SUBDIR += rubygem-aws-sdk-kinesisvideosignalingchannels
     SUBDIR += rubygem-aws-sdk-kinesisvideowebrtcstorage
+    SUBDIR += rubygem-aws-sdk-kiroadmin
     SUBDIR += rubygem-aws-sdk-kms
     SUBDIR += rubygem-aws-sdk-kms-gitlab
     SUBDIR += rubygem-aws-sdk-lakeformation

@@ -768,7 +768,6 @@
     SUBDIR += p5-CGI-Upload
     SUBDIR += p5-CGI-Utils
     SUBDIR += p5-CGI-XMLApplication
-    SUBDIR += p5-CIF-Client
     SUBDIR += p5-CSS-DOM
     SUBDIR += p5-CSS-Inliner
     SUBDIR += p5-Catalyst-Action-REST
@@ -926,7 +925,6 @@
     SUBDIR += p5-Data-TreeDumper-Renderer-DHTML
     SUBDIR += p5-Data-Validate-URI
     SUBDIR += p5-Emplacken
-    SUBDIR += p5-FAQ-OMatic
     SUBDIR += p5-FCGI
     SUBDIR += p5-FCGI-Async
     SUBDIR += p5-FCGI-Client

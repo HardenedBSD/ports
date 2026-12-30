@@ -158,7 +158,11 @@
     SUBDIR += enc
     SUBDIR += enchive
     SUBDIR += eschalot
+<<<<<<< HEAD
     SUBDIR += evilginx2
+=======
+    SUBDIR += evil-winrm
+>>>>>>> rad/freebsd/main
     SUBDIR += expiretable
     SUBDIR += exploit-pattern
     SUBDIR += exploitdb

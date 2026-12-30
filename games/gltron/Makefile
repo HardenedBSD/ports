@@ -17,7 +17,7 @@ LIB_DEPENDS=	libpng.so:graphics/png
 USE_HARDENING=	pie:off
 
 USES=		gl gmake sdl
-USE_GL=		gl
+USE_GL=		gl glu
 USE_SDL=	sdl sound
 GNU_CONFIGURE=	yes
 CONFIGURE_ARGS=	--disable-warn

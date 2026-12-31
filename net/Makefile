@@ -519,7 +519,6 @@
     SUBDIR += nats-nkeys
     SUBDIR += nats-nsc
     SUBDIR += nats-server
-    SUBDIR += nats-streaming-server
     SUBDIR += nats-surveyor
     SUBDIR += nats-top
     SUBDIR += nats-tui
@@ -966,7 +965,6 @@
     SUBDIR += pear-Net_Finger
     SUBDIR += pear-Net_Geo
     SUBDIR += pear-Net_GeoIP
-    SUBDIR += pear-Net_Growl
     SUBDIR += pear-Net_IDNA
     SUBDIR += pear-Net_IPv4
     SUBDIR += pear-Net_IPv6
@@ -1004,9 +1002,6 @@
     SUBDIR += pen
     SUBDIR += php-oauth
     SUBDIR += php-xmlrpc
-    SUBDIR += php82-ldap
-    SUBDIR += php82-soap
-    SUBDIR += php82-sockets
     SUBDIR += php83-ldap
     SUBDIR += php83-soap
     SUBDIR += php83-sockets

@@ -158,8 +158,6 @@
     SUBDIR += dojo
     SUBDIR += dokuwiki
     SUBDIR += dolibarr
-    SUBDIR += dolibarr19
-    SUBDIR += dolibarr20
     SUBDIR += dolibarr21
     SUBDIR += dolibarr22
     SUBDIR += dolibarr23
@@ -435,7 +433,6 @@
     SUBDIR += mimetex
     SUBDIR += mini_httpd
     SUBDIR += miniflux
-    SUBDIR += minio
     SUBDIR += minio-client
     SUBDIR += miniserve
     SUBDIR += mirrorselect
@@ -447,7 +444,6 @@
     SUBDIR += mod_auth_gssapi
     SUBDIR += mod_auth_kerb2
     SUBDIR += mod_auth_mellon
-    SUBDIR += mod_auth_mysql2
     SUBDIR += mod_auth_mysql_another
     SUBDIR += mod_auth_openidc
     SUBDIR += mod_auth_pam2
@@ -466,7 +462,6 @@
     SUBDIR += mod_fileiri
     SUBDIR += mod_gnutls
     SUBDIR += mod_h264_streaming
-    SUBDIR += mod_http2
     SUBDIR += mod_jk
     SUBDIR += mod_limitipconn2
     SUBDIR += mod_log_sql
@@ -477,7 +472,6 @@
     SUBDIR += mod_mono
     SUBDIR += mod_mpm_itk
     SUBDIR += mod_perl2
-    SUBDIR += mod_php82
     SUBDIR += mod_php83
     SUBDIR += mod_php84
     SUBDIR += mod_php85
@@ -653,11 +647,6 @@
     SUBDIR += owncloud
     SUBDIR += p5-AMF-Perl
     SUBDIR += p5-Acme-Monta
-    SUBDIR += p5-Amon2
-    SUBDIR += p5-Amon2-Lite
-    SUBDIR += p5-Amon2-Plugin-LogDispatch
-    SUBDIR += p5-Amon2-Plugin-Web-CSRFDefender
-    SUBDIR += p5-Amon2-Plugin-Web-MobileAgent
     SUBDIR += p5-Any-Template
     SUBDIR += p5-Any-URI-Escape
     SUBDIR += p5-AnyEvent-HTTP
@@ -1107,7 +1096,6 @@
     SUBDIR += p5-HTTP-Session
     SUBDIR += p5-HTTP-Session-State-MobileAgentID
     SUBDIR += p5-HTTP-Session-Store-DBI
-    SUBDIR += p5-HTTP-Session2
     SUBDIR += p5-HTTP-Simple
     SUBDIR += p5-HTTP-SimpleLinkChecker
     SUBDIR += p5-HTTP-Size
@@ -1548,9 +1536,6 @@
     SUBDIR += php-laminas-feed
     SUBDIR += php-solr
     SUBDIR += php-url-highlight
-    SUBDIR += php82-opcache
-    SUBDIR += php82-session
-    SUBDIR += php82-tidy
     SUBDIR += php83-opcache
     SUBDIR += php83-session
     SUBDIR += php83-tidy
@@ -1566,9 +1551,6 @@
     SUBDIR += phpmyfaq
     SUBDIR += phprecipebook
     SUBDIR += phpsysinfo
-    SUBDIR += phpvirtualbox
-    SUBDIR += phpvirtualbox-70
-    SUBDIR += phpvirtualbox-71
     SUBDIR += phpvirtualbox-72
     SUBDIR += phpvirtualbox-legacy
     SUBDIR += piwigo
@@ -2147,7 +2129,6 @@
     SUBDIR += py-yubal-api
     SUBDIR += pydio-cells
     SUBDIR += qdecoder
-    SUBDIR += qhttpengine
     SUBDIR += qt5-webchannel
     SUBDIR += qt5-webglplugin
     SUBDIR += qt5-websockets
@@ -2848,7 +2829,6 @@
     SUBDIR += websocat
     SUBDIR += websocketd
     SUBDIR += webstone
-    SUBDIR += webtrees21
     SUBDIR += webtrees22
     SUBDIR += wget2
     SUBDIR += wgetpaste

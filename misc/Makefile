@@ -36,7 +36,6 @@
     SUBDIR += binbloom
     SUBDIR += binclock
     SUBDIR += binocle
-    SUBDIR += biosfont-demos
     SUBDIR += birthday
     SUBDIR += blogwatcher
     SUBDIR += bogosort
@@ -433,7 +432,6 @@
     SUBDIR += pecl-timezonedb
     SUBDIR += perkeep
     SUBDIR += pfm
-    SUBDIR += php82-calendar
     SUBDIR += php83-calendar
     SUBDIR += php84-calendar
     SUBDIR += php85-calendar

@@ -176,7 +176,6 @@
     SUBDIR += lxqt-clip
     SUBDIR += lxqt-notificationd
     SUBDIR += maliit-framework
-    SUBDIR += maliit-keyboard
     SUBDIR += mate-indicator-applet
     SUBDIR += mate-notification-daemon
     SUBDIR += mate-utils
@@ -209,7 +208,6 @@
     SUBDIR += phpicalendar
     SUBDIR += pim-data-exporter
     SUBDIR += pim-sieve-editor
-    SUBDIR += pinot
     SUBDIR += pipecolor
     SUBDIR += plan
     SUBDIR += plans
@@ -249,7 +247,6 @@
     SUBDIR += qmd
     SUBDIR += qmediamanager
     SUBDIR += qownnotes
-    SUBDIR += qtfeedback
     SUBDIR += readur
     SUBDIR += recoll
     SUBDIR += rednotebook

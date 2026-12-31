@@ -121,9 +121,7 @@
     SUBDIR += bchunk
     SUBDIR += beadm
     SUBDIR += beats8
-    SUBDIR += beats91
     SUBDIR += beats92
-    SUBDIR += beats93
     SUBDIR += beats94
     SUBDIR += beats95
     SUBDIR += beats96
@@ -134,7 +132,6 @@
     SUBDIR += bhyvemgr
     SUBDIR += bhyvemgrd
     SUBDIR += bin
-    SUBDIR += biosfont
     SUBDIR += bkpupsd
     SUBDIR += bksh
     SUBDIR += bkt
@@ -1018,8 +1015,6 @@
     SUBDIR += pfstat
     SUBDIR += pftables
     SUBDIR += pftop
-    SUBDIR += php82-fileinfo
-    SUBDIR += php82-posix
     SUBDIR += php83-fileinfo
     SUBDIR += php83-posix
     SUBDIR += php84-fileinfo

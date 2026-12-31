@@ -224,7 +224,6 @@
     SUBDIR += goattracker
     SUBDIR += gogglesmm
     SUBDIR += gonic
-    SUBDIR += goobox
     SUBDIR += gramofile
     SUBDIR += grip
     SUBDIR += gsequencer
@@ -346,7 +345,6 @@
     SUBDIR += libcanberra-pulse
     SUBDIR += libcdaudio
     SUBDIR += libconvolve
-    SUBDIR += libcoverart
     SUBDIR += libdiscid
     SUBDIR += libdjinterop
     SUBDIR += libdssialsacompat

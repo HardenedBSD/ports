@@ -52,7 +52,6 @@
     SUBDIR += amberfish
     SUBDIR += angle-grinder
     SUBDIR += ansifilter
-    SUBDIR += antiword
     SUBDIR += apache-commons-csv
     SUBDIR += apache-poi
     SUBDIR += apache-solr
@@ -209,7 +208,6 @@
     SUBDIR += fa-aspell
     SUBDIR += fblog
     SUBDIR += fcitx-m17n
-    SUBDIR += fcitx-qt5
     SUBDIR += fcitx-table-other
     SUBDIR += fcitx5
     SUBDIR += fcitx5-afrim
@@ -369,8 +367,6 @@
     SUBDIR += kf6-syntax-highlighting
     SUBDIR += kibana8
     SUBDIR += kibana91
-    SUBDIR += kibana92
-    SUBDIR += kibana93
     SUBDIR += kibana94
     SUBDIR += kibana95
     SUBDIR += kibana96
@@ -386,7 +382,6 @@
     SUBDIR += kn-aspell
     SUBDIR += kompare
     SUBDIR += krep
-    SUBDIR += kreport
     SUBDIR += ku-aspell
     SUBDIR += ky-aspell
     SUBDIR += l2a
@@ -1296,15 +1291,6 @@
     SUBDIR += peg
     SUBDIR += perl2html
     SUBDIR += php-pspell
-    SUBDIR += php82-ctype
-    SUBDIR += php82-dom
-    SUBDIR += php82-enchant
-    SUBDIR += php82-pspell
-    SUBDIR += php82-simplexml
-    SUBDIR += php82-xml
-    SUBDIR += php82-xmlreader
-    SUBDIR += php82-xmlwriter
-    SUBDIR += php82-xsl
     SUBDIR += php83-ctype
     SUBDIR += php83-dom
     SUBDIR += php83-enchant
@@ -1484,7 +1470,6 @@
     SUBDIR += py-gi-docgen
     SUBDIR += py-gladtex
     SUBDIR += py-graphemeu
-    SUBDIR += py-grep-ast
     SUBDIR += py-griffe
     SUBDIR += py-griffecli
     SUBDIR += py-griffelib
@@ -1583,7 +1568,6 @@
     SUBDIR += py-mkdocstrings
     SUBDIR += py-mkdocstrings-crystal
     SUBDIR += py-mkdocstrings-python
-    SUBDIR += py-mkdocstrings-python-legacy
     SUBDIR += py-morse3
     SUBDIR += py-multimark
     SUBDIR += py-mwparserfromhell
@@ -1800,7 +1784,6 @@
     SUBDIR += py-textual-fastdatatable
     SUBDIR += py-textual-image
     SUBDIR += py-textual-speedups
-    SUBDIR += py-textual-textarea
     SUBDIR += py-textual0
     SUBDIR += py-textwrap3
     SUBDIR += py-three-merge
@@ -1886,7 +1869,6 @@
     SUBDIR += redet
     SUBDIR += redisearch
     SUBDIR += redisearch2
-    SUBDIR += redisearch24
     SUBDIR += redisearch26
     SUBDIR += redisearch28
     SUBDIR += redland
@@ -2322,7 +2304,6 @@
     SUBDIR += wordnet
     SUBDIR += write-good
     SUBDIR += wv
-    SUBDIR += wv2
     SUBDIR += xalan-j
     SUBDIR += xan
     SUBDIR += xenv

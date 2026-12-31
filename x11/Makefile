@@ -413,10 +413,8 @@
     SUBDIR += py-nwg-displays
     SUBDIR += py-pyautogui
     SUBDIR += py-pynput
-    SUBDIR += py-pyscreenshot
     SUBDIR += py-pyscreeze
     SUBDIR += py-python-xapp
-    SUBDIR += py-pyvirtualdisplay
     SUBDIR += py-screeninfo
     SUBDIR += py-waypaper
     SUBDIR += py-xcffib
@@ -518,7 +516,6 @@
     SUBDIR += walker
     SUBDIR += wallutils
     SUBDIR += watershot
-    SUBDIR += waveterm
     SUBDIR += way-displays
     SUBDIR += waybar
     SUBDIR += waycheck

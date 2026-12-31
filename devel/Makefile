@@ -217,7 +217,6 @@
     SUBDIR += appstream-glib
     SUBDIR += appstream-qt
     SUBDIR += apr1
-    SUBDIR += arcanist
     SUBDIR += arcanist-lib
     SUBDIR += arduino
     SUBDIR += arduino-avrdude
@@ -679,7 +678,6 @@
     SUBDIR += efl
     SUBDIR += egypt
     SUBDIR += eiffelstudio
-    SUBDIR += electron41
     SUBDIR += electron42
     SUBDIR += electron43
     SUBDIR += electron44
@@ -693,7 +691,6 @@
     SUBDIR += elfutils
     SUBDIR += elm-format
     SUBDIR += emacs-lsp-booster
-    SUBDIR += embb
     SUBDIR += emscripten
     SUBDIR += enkits
     SUBDIR += entt
@@ -707,7 +704,6 @@
     SUBDIR += esbuild
     SUBDIR += estd
     SUBDIR += etcd
-    SUBDIR += etcd34
     SUBDIR += etcd35
     SUBDIR += etcd36
     SUBDIR += etcd37
@@ -4332,7 +4328,6 @@
     SUBDIR += pecl-opentelemetry
     SUBDIR += pecl-protobuf
     SUBDIR += pecl-psr
-    SUBDIR += pecl-runkit7
     SUBDIR += pecl-sync
     SUBDIR += pecl-uploadprogress
     SUBDIR += pecl-uuid
@@ -4346,7 +4341,6 @@
     SUBDIR += perfetto
     SUBDIR += performance
     SUBDIR += perlconsole
-    SUBDIR += phabricator
     SUBDIR += phasar
     SUBDIR += phorgeit-arcanist
     SUBDIR += phorgeit-arcanist-lib
@@ -4365,16 +4359,6 @@
     SUBDIR += php-raphf
     SUBDIR += php-swoole
     SUBDIR += php-xdebug
-    SUBDIR += php82-ffi
-    SUBDIR += php82-gettext
-    SUBDIR += php82-intl
-    SUBDIR += php82-pcntl
-    SUBDIR += php82-readline
-    SUBDIR += php82-shmop
-    SUBDIR += php82-sysvmsg
-    SUBDIR += php82-sysvsem
-    SUBDIR += php82-sysvshm
-    SUBDIR += php82-tokenizer
     SUBDIR += php83-ffi
     SUBDIR += php83-gettext
     SUBDIR += php83-intl
@@ -8847,7 +8831,6 @@
     SUBDIR += subprocess
     SUBDIR += subprocess.h
     SUBDIR += subversion
-    SUBDIR += subversion-book
     SUBDIR += subversion-lts
     SUBDIR += subversive
     SUBDIR += sunpromake
@@ -8855,7 +8838,6 @@
     SUBDIR += sv
     SUBDIR += svk
     SUBDIR += svn2git
-    SUBDIR += svn_load_dirs
     SUBDIR += svntrac
     SUBDIR += swank-clojure
     SUBDIR += swig
@@ -9082,7 +9064,6 @@
     SUBDIR += z80ex
     SUBDIR += z88dk
     SUBDIR += zanata-cli
-    SUBDIR += zapcc
     SUBDIR += zeal
     SUBDIR += zfp
     SUBDIR += zix

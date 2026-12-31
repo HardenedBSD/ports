@@ -6028,3 +6028,132 @@ databases/redis86||2026-12-29|Has expired: Upstream END of life reached on 2026-
 math/py-numpy1|math/py-numpy|2026-12-29|Unsupported upstream and outdated, no consumers remaining
 www/faup||2026-12-30|Has expired: No users in Ports
 devel/py-versiontools||2026-12-30|Has expired: No releases since 2012, imports distutils (removed in Python 3.12)
+textproc/redisearch24|textproc/redisearch26|2026-12-31|Upstream EOLed version
+www/minio||2026-12-31|Upstream unmaintained
+filesystems/moosefs-cgi|filesystems/moosefs-gui|2026-12-31|Renamed to moosefs-gui
+www/p5-Amon2-Plugin-LogDispatch||2026-12-31|Depends on expiring www/p5-Amon2
+www/p5-Amon2-Lite||2026-12-31|Depends on expiring www/p5-Amon2
+www/p5-Amon2-Plugin-Web-CSRFDefender||2026-12-31|Depends on expiring www/p5-Amon2
+www/p5-Amon2-Plugin-Web-MobileAgent||2026-12-31|Depends on expiring www/p5-Amon2
+textproc/wv2||2026-12-31|No consumers in Ports, does not build with CMake 4
+devel/zapcc||2026-12-31|Abandoned upstream, based on an outdated LLVM 5 snapshot from 2018
+devel/phabricator|devel/phorgeit-phorge|2026-12-31|Discontinued, use devel/phorgeit-phorge instead
+www/webtrees21|www/webtrees22|2026-12-31|Has expired: Uses obsolete PHP version; use www/webtrees22 instead
+www/dolibarr19|www/dolibarr20|2026-12-31|Has expired: php82 is the recommended max version for run it
+www/dolibarr20|www/dolibarr21|2026-12-31|Has expired: php82 is the recommended max version for run it
+devel/pecl-runkit7||2026-12-31|Uses upstream EOLed php82 which will retire soon
+archivers/php82-phar|archivers/php83-phar|2026-12-31|Has expired: Security support ended on 2026-12-31
+archivers/php82-bz2|archivers/php83-bz2|2026-12-31|Has expired: Security support ended on 2026-12-31
+archivers/php82-zlib|archivers/php83-zlib|2026-12-31|Has expired: Security support ended on 2026-12-31
+archivers/php82-zip|archivers/php83-zip|2026-12-31|Has expired: Security support ended on 2026-12-31
+converters/php82-mbstring|converters/php83-mbstring|2026-12-31|Has expired: Security support ended on 2026-12-31
+converters/php82-iconv|converters/php83-iconv|2026-12-31|Has expired: Security support ended on 2026-12-31
+net-mgmt/php82-snmp|net-mgmt/php83-snmp|2026-12-31|Has expired: Security support ended on 2026-12-31
+lang/php82|lang/php83|2026-12-31|Has expired: Security support ended on 2026-12-31
+lang/php82-extensions|lang/php83-extensions|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-tokenizer|devel/php83-tokenizer|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-sysvshm|devel/php83-sysvshm|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-gettext|devel/php83-gettext|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-ffi|devel/php83-ffi|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-intl|devel/php83-intl|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-pcntl|devel/php83-pcntl|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-readline|devel/php83-readline|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-sysvsem|devel/php83-sysvsem|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-sysvmsg|devel/php83-sysvmsg|2026-12-31|Has expired: Security support ended on 2026-12-31
+devel/php82-shmop|devel/php83-shmop|2026-12-31|Has expired: Security support ended on 2026-12-31
+math/php82-gmp|math/php83-gmp|2026-12-31|Has expired: Security support ended on 2026-12-31
+math/php82-bcmath|math/php83-bcmath|2026-12-31|Has expired: Security support ended on 2026-12-31
+sysutils/php82-fileinfo|sysutils/php83-fileinfo|2026-12-31|Has expired: Security support ended on 2026-12-31
+sysutils/php82-posix|sysutils/php83-posix|2026-12-31|Has expired: Security support ended on 2026-12-31
+graphics/php82-exif|graphics/php83-exif|2026-12-31|Has expired: Security support ended on 2026-12-31
+graphics/php82-gd|graphics/php83-gd|2026-12-31|Has expired: Security support ended on 2026-12-31
+mail/php82-imap|mail/php83-imap|2026-12-31|Has expired: Security support ended on 2026-12-31
+www/php82-session|www/php83-session|2026-12-31|Has expired: Security support ended on 2026-12-31
+www/mod_php82|www/mod_php83|2026-12-31|Has expired: Security support ended on 2026-12-31
+www/php82-opcache|www/php83-opcache|2026-12-31|Has expired: Security support ended on 2026-12-31
+www/php82-tidy|www/php83-tidy|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-xml|textproc/php83-xml|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-xmlwriter|textproc/php83-xmlwriter|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-xsl|textproc/php83-xsl|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-dom|textproc/php83-dom|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-simplexml|textproc/php83-simplexml|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-enchant|textproc/php83-enchant|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-xmlreader|textproc/php83-xmlreader|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-pspell|textproc/php83-pspell|2026-12-31|Has expired: Security support ended on 2026-12-31
+textproc/php82-ctype|textproc/php83-ctype|2026-12-31|Has expired: Security support ended on 2026-12-31
+ftp/php82-ftp|ftp/php83-ftp|2026-12-31|Has expired: Security support ended on 2026-12-31
+ftp/php82-curl|ftp/php83-curl|2026-12-31|Has expired: Security support ended on 2026-12-31
+misc/php82-calendar|misc/php83-calendar|2026-12-31|Has expired: Security support ended on 2026-12-31
+net/php82-soap|net/php83-soap|2026-12-31|Has expired: Security support ended on 2026-12-31
+net/php82-ldap|net/php83-ldap|2026-12-31|Has expired: Security support ended on 2026-12-31
+net/php82-sockets|net/php83-sockets|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_pgsql|databases/php83-pdo_pgsql|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pgsql|databases/php83-pgsql|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_firebird|databases/php83-pdo_firebird|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-odbc|databases/php83-odbc|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_dblib|databases/php83-pdo_dblib|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-dba|databases/php83-dba|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-mysqli|databases/php83-mysqli|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_mysql|databases/php83-pdo_mysql|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo|databases/php83-pdo|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_sqlite|databases/php83-pdo_sqlite|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-pdo_odbc|databases/php83-pdo_odbc|2026-12-31|Has expired: Security support ended on 2026-12-31
+databases/php82-sqlite3|databases/php83-sqlite3|2026-12-31|Has expired: Security support ended on 2026-12-31
+security/php82-filter|security/php83-filter|2026-12-31|Has expired: Security support ended on 2026-12-31
+security/php82-sodium|security/php83-sodium|2026-12-31|Has expired: Security support ended on 2026-12-31
+games/regoth||2026-12-31|Last release 8 years ago, does not build with CMake 4
+x11/py-pyvirtualdisplay||2026-12-31|Has expired: Depends on expired x11/py-pyscreenshot
+x11/py-pyscreenshot||2026-12-31|Has expired: Deprecated in favor of py-pillow
+x11/waveterm||2026-12-31|Has expired: Depends on expired devel/electron41
+devel/electron41||2026-12-31|Has expired: EOLed upstream, switch to newer version
+www/p5-Amon2||2026-12-31|Has expired: Depends on expired www/p5-HTTP-Session2
+textproc/py-grep-ast||2026-12-31|Has expired: Depends on expired devel/py-tree-sitter-languages
+textproc/kibana92||2026-12-31|Has expired: Support for 9.2.x has ended 05 May 2026 - use kibana94 or kibana95 instead
+textproc/kibana93||2026-12-31|Has expired: Support for 9.3.x has ended 04 Aug 2026 - use kibana94 or kibana95 instead
+textproc/py-mkdocstrings-python-legacy|textproc/py-mkdocstrings|2026-12-31|Has expired: Upstream repo archived on 29th September 2026. Please use textproc/py-mkdocstrings instead
+databases/kexi||2026-12-31|Has expired: Abandoned, unlikely to be ported to Qt6
+textproc/kreport||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+x11-toolkits/kproperty||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+devel/etcd34||2026-12-31|Has expired: EOL 2026-06-01
+multimedia/ffmpeg3||2026-12-31|Has expired: There are no more consumers of this old version in the ports tree
+chinese/wordpress-zh_TW|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+devel/arcanist||2026-12-31|Has expired: Discontinued, use devel/phorgeit-arcanist instead
+german/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+japanese/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+www/phpvirtualbox|www/phpvirtualbox-72|2026-12-31|Has expired: Upstream EOL reaches on 2024-01-31, use www/phpvirtualbox-72 instead
+www/phpvirtualbox-70|www/phpvirtualbox-72|2026-12-31|Has expired: Upstream EOL reaches on 2025-04-15, use www/phpvirtualbox-72 instead
+net/pear-Net_Growl||2026-12-31|Has expired: Upstream project is abandoned and its repository is archived
+comms/dcf77pi||2026-12-31|Has expired: No development for years, consider using misc/radio_datetime_analyzer instead
+comms/serialoverip||2026-12-31|Has expired: Hasn't been touched in 24yrs. Too niche in todays world
+emulators/virtualbox-ose-additions||2026-12-31|Has expired: Upstream EOL reaches on 2024-01-31, use emulators/virtualbox-ose-additions-72 instead
+emulators/virtualbox-ose-additions-70||2026-12-31|Has expired: Upstream EOL reaches on 2025-04-15, use emulators/virtualbox-ose-additions-72 instead
+misc/biosfont-demos||2026-12-31|Has expired: No development in years
+sysutils/biosfont||2026-12-31|Has expired: No development in years, does not work properly on modern systems
+japanese/fcitx-skk||2026-12-31|Has expired: Abandoned, migrate to fcitx5-cskk or fcitx5-skk
+sysutils/beats93||2026-12-31|Has expired: Support for 9.3.x has ended 04 Aug 2026 - use beats94 or beats95 instead
+www/qhttpengine||2026-12-31|Has expired: Obsolete: hasn't been updated in 8 years, the only users in general are legacy apps
+sysutils/beats91||2026-12-31|Has expired: Support for 9.1.x has ended 03 Feb 2026 - use beats94 or beats95 instead
+www/mod_auth_mysql2||2026-12-31|Has expired: Abandoned upstream, use mod_authn_dbd/mod_authz_dbd instead
+devel/svn_load_dirs||2026-12-31|Has expired: Superseded upstream by tools/client-side/svn-vendor.py, which devel/subversion no longer bundles; fetch it directly from a release tarball if you need it
+www/phpvirtualbox-71|www/phpvirtualbox-72|2026-12-31|Has expired: Upstream EOL reaches on 2026-04-21, use www/phpvirtualbox-72 instead
+games/wxlauncher||2026-12-31|Has expired: No releases in 10 years, does not build with CMake 4
+games/zdoom||2026-12-31|Has expired: Last release years ago, does not build with CMake 4
+devel/subversion-book||2026-12-31|Has expired: Horribly out of date, documents Subversion 1.7 only
+net/nats-streaming-server|net/nats-server|2026-12-31|Has expired: Deprecated by upstream, use JetStream in net/nats-server instead
+devel/embb||2026-12-31|Has expired: No active upstream development
+audio/goobox||2026-12-31|Has expired: Depends on expired audio/libcoverart
+audio/libcoverart||2026-12-31|Has expired: Abandoned upstream, does not build with CMake 4
+deskutils/maliit-keyboard||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+deskutils/qtfeedback||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+databases/kdb||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+databases/py-harlequin-mysql||2026-12-31|Has expired: Depends on expiring databases/py-harlequin
+databases/py-harlequin-postgres||2026-12-31|Has expired: Depends on expiring databases/py-harlequin
+databases/py-harlequin||2026-12-31|Has expired: Depends on expiring textproc/py-textual-textarea
+textproc/py-textual-textarea||2026-12-31|Has expired: Depends on expired devel/py-tree-sitter-languages
+www/p5-HTTP-Session2||2026-12-31|Has expired: Upstream indicated that it is deprecated and no longer suitable for use
+deskutils/pinot||2026-12-31|Has expired: Depends on expired and vulnerable textproc/antiword
+mail/textmail||2026-12-31|Has expired: Depends on expired and vulnerable textproc/antiword
+textproc/antiword||2026-12-31|Has expired: Abandoned upstream since 2005, unfixed CVE-2026-111677 and CVE-2026-111678
+graphics/ampasACES-container||2026-12-31|Has expired: Ancient software, archived upstream, does not build with CMake 4
+textproc/fcitx-qt5||2026-12-31|Has expired: Archived upstream because fcitx has been superceded by fcitx5-qt{5,6}
+www/mod_http2||2026-12-31|Has expired: Standalone mod_http2 project has been archived, use the module shipped with www/apache24

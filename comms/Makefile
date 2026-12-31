@@ -25,7 +25,6 @@
     SUBDIR += cwdaemon
     SUBDIR += cwstudio
     SUBDIR += cyclonedds
-    SUBDIR += dcf77pi
     SUBDIR += deforaos-phone
     SUBDIR += dfu-buddy
     SUBDIR += dfu-programmer
@@ -189,7 +188,6 @@
     SUBDIR += sdr++
     SUBDIR += sdrangel
     SUBDIR += ser2net
-    SUBDIR += serialoverip
     SUBDIR += sigdigger
     SUBDIR += sigutils
     SUBDIR += smstools3

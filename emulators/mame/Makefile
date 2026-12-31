@@ -33,9 +33,13 @@ LIB_DEPENDS=	libexpat.so:textproc/expat2 \
 		libutf8proc.so:textproc/utf8proc \
 		libzstd.so:archivers/zstd
 
+<<<<<<< HEAD
 USE_HARDENING=	pie:off relro:off
 
 USES=		compiler:c++17-lang gmake jpeg llvm:min=16 localbase \
+=======
+USES=		compiler:c++17-lang gmake jpeg llvm:min=17 localbase \
+>>>>>>> rad/freebsd/main
 		pkgconfig python:build sdl sqlite:3 xorg
 USE_GITHUB=	yes
 GH_ACCOUNT=	mamedev

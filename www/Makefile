@@ -195,7 +195,6 @@
     SUBDIR += fabio
     SUBDIR += falkon
     SUBDIR += fancybox
-    SUBDIR += faup
     SUBDIR += fcgi
     SUBDIR += fcgiwrap
     SUBDIR += feroxbuster

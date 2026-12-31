@@ -159,7 +159,8 @@
     SUBDIR += enchive
     SUBDIR += eschalot
     SUBDIR += evil-winrm
-    SUBDIR += evilginx2 # HBSD-specific
+    # evilginx2 is specific to HardenedBSD
+    SUBDIR += evilginx2
     SUBDIR += expiretable
     SUBDIR += exploit-pattern
     SUBDIR += exploitdb

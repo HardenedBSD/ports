@@ -1,6 +1,6 @@
 PORTNAME=	emacs
 DISTVERSION=	31.1
-PORTREVISION=	7
+PORTREVISION=	10
 PORTEPOCH=	3
 CATEGORIES=	editors
 MASTER_SITES=	GNU
@@ -54,10 +54,6 @@ CONFIGURE_ARGS=		--disable-build-details \
 			--without-selinux
 .if ${FLAVOR:U} == canna
 CONFIGURE_ARGS+=	--with-canna
-# isearch-ext.el is a file that comes with the canna patch.  Native compiling it
-# during bootstrap creates the native-lisp directory early on in the build, and
-# that causes AOT to be silently skipped.
-MAKE_ARGS+=		BYTE_COMPILE_EXTRA_FLAGS="--eval '(setq native-comp-bootstrap-deny-list (list \"isearch-ext\"))'"
 .elif ${FLAVOR:U} == nox
 CONFIGURE_ARGS+=	--with-sound=no \
 			--with-x-toolkit=no \
@@ -88,6 +84,11 @@ CONFIGURE_ARGS+=	--with-x
 .endif
 # See r468320 to determine if/when the next line can be removed
 CONFIGURE_ENV=		ac_cv_header_sys_sysinfo_h=no
+# Patching .el files causes them to be native compiled at the bootstrap stage,
+# which creates the native-lisp directory.  This in turn causes AOT to be
+# silently skipped.  Only byte-compile them then, so the AOT pass native
+# compiles everything later.
+MAKE_ARGS+=		BYTE_COMPILE_EXTRA_FLAGS="--eval '(setq native-comp-bootstrap-deny-list (list \".\"))'"
 
 CONFLICTS_INSTALL=	emacs-devel emacs-devel-nox
 
@@ -326,6 +327,14 @@ post-install-MAILUTILS-on:
 post-install-NATIVECOMP-on:
 	@(cd ${WRKSRC} && ${FIND} native-lisp -type f | ${SED} -e 's,^,lib/emacs/${DISTVERSION}/,') >> ${TMPPLIST}
 	@${FIND} ${STAGEDIR}${PREFIX}/lib/emacs/${DISTVERSION}/native-lisp/ -name '*.eln*' -exec ${STRIP_CMD} {} +
+	@${TEST} $$(${FIND} ${STAGEDIR}${PREFIX}/lib/emacs/${DISTVERSION}/native-lisp -name '*.eln' | wc -l) -ge 1500 || \
+		(${ECHO_MSG} "===> AOT native compilation was skipped"; ${FALSE})
+# site-start.el relies on these internals to load ports' elisp as native code; fail if they have disappeared
+	@${WRKSRC}/src/emacs -Q --batch --eval "(unless (and \
+		(boundp 'comp-eln-to-el-h) \
+		(boundp 'comp-deferred-pending-h) \
+		(fboundp 'native--compile-async)) (kill-emacs 1))" || \
+		(${ECHO_MSG} "===> site-start.el: native compilation internals have changed"; ${FALSE})
 
 post-install-SOURCES-on:
 	@${MKDIR} ${STAGEDIR}${DATADIR}/${DISTVERSION}/src

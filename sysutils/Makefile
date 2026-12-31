@@ -1504,6 +1504,7 @@
     SUBDIR += testdisk
     SUBDIR += tflint
     SUBDIR += thefish
+    SUBDIR += thunar-disk-usage-plugin
     SUBDIR += tiempo
     SUBDIR += timelimit
     SUBDIR += timemon

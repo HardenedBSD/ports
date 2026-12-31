@@ -4,14 +4,14 @@ DISTVERSIONPREFIX=	v
 PORTREVISION=	1
 CATEGORIES=	devel
 
-MAINTAINER=	ports@FreeBSD.org
+MAINTAINER=	joneum@FreeBSD.org
 COMMENT=	Standard lockfile library
 WWW=		https://github.com/miquels/liblockfile
 
-LICENSE=	GPLv2+ LGPL21+
+LICENSE=	GPLv2+ LGPL20+
 LICENSE_COMB=	multi
 LICENSE_FILE_GPLv2+ =	${WRKSRC}/licenses/GPL-2
-LICENSE_FILE_LGPL21+ =	${WRKSRC}/licenses/LGPL-2
+LICENSE_FILE_LGPL20+ =	${WRKSRC}/licenses/LGPL-2
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	miquels

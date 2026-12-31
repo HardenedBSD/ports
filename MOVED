@@ -6117,7 +6117,7 @@ x11-toolkits/kproperty||2026-12-31|Has expired: Development discontinued, does n
 devel/etcd34||2026-12-31|Has expired: EOL 2026-06-01
 multimedia/ffmpeg3||2026-12-31|Has expired: There are no more consumers of this old version in the ports tree
 chinese/wordpress-zh_TW|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
-devel/arcanist||2026-12-31|Has expired: Discontinued, use devel/phorgeit-arcanist instead
+devel/arcanist|devel/phorgeit-arcanist|2026-12-31|Has expired: Discontinued, use devel/phorgeit-arcanist instead
 german/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
 japanese/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
 www/phpvirtualbox|www/phpvirtualbox-72|2026-12-31|Has expired: Upstream EOL reaches on 2024-01-31, use www/phpvirtualbox-72 instead
@@ -6151,9 +6151,47 @@ databases/py-harlequin-postgres||2026-12-31|Has expired: Depends on expiring dat
 databases/py-harlequin||2026-12-31|Has expired: Depends on expiring textproc/py-textual-textarea
 textproc/py-textual-textarea||2026-12-31|Has expired: Depends on expired devel/py-tree-sitter-languages
 www/p5-HTTP-Session2||2026-12-31|Has expired: Upstream indicated that it is deprecated and no longer suitable for use
-deskutils/pinot||2026-12-31|Has expired: Depends on expired and vulnerable textproc/antiword
 mail/textmail||2026-12-31|Has expired: Depends on expired and vulnerable textproc/antiword
 textproc/antiword||2026-12-31|Has expired: Abandoned upstream since 2005, unfixed CVE-2026-111677 and CVE-2026-111678
 graphics/ampasACES-container||2026-12-31|Has expired: Ancient software, archived upstream, does not build with CMake 4
 textproc/fcitx-qt5||2026-12-31|Has expired: Archived upstream because fcitx has been superceded by fcitx5-qt{5,6}
 www/mod_http2||2026-12-31|Has expired: Standalone mod_http2 project has been archived, use the module shipped with www/apache24
+databases/mysql80-client||2026-12-31|Has expired: EOLed upstream, switch to newer version
+databases/mysql80-server||2026-12-31|Has expired: EOLed upstream, switch to newer version
+games/openspades||2026-12-31|Has expired: Last release years ago, does not build with CMake 4
+devel/py-aiocache||2026-12-31|Has expired: No longer used by any port in the tree
+sysutils/logstash91||2026-12-31|Has expired: Support for 9.1.x has ended 03 Feb 2026 - use logstash94 or logstash95 instead
+emulators/virtualbox-ose-kmod|emulators/virtualbox-ose-kmod-72|2026-12-31|Has expired: Upstream EOL reaches on 2024-01-31, use emulators/virtualbox-ose-kmod-72 instead
+deskutils/maliit-framework||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+devel/injeqt||2026-12-31|Has expired: Development discontinued, does not support Qt 6
+sysutils/beats92||2026-12-31|Has expired: Support for 9.2.x has ended 05 May 2026 - use beats94 or beats95 instead
+sysutils/logstash92||2026-12-31|Has expired: Support for 9.2.x has ended 05 May 2026 - use logstash94 or logstash95 instead
+sysutils/logstash93||2026-12-31|Has expired: Support for 9.3.x has ended 04 Aug 2026 - use logstash94 or logstash95 instead
+emulators/virtualbox-ose-kmod-71|emulators/virtualbox-ose-kmod-72|2026-12-31|Has expired: Upstream EOL reaches on 2026-04-21, use emulators/virtualbox-ose-kmod-72 instead
+french/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+emulators/virtualbox-ose-additions-71|emulators/virtualbox-ose-additions-72|2026-12-31|Has expired: Upstream EOL reaches on 2026-04-21, use emulators/virtualbox-ose-additions-72 instead
+x11/qimageblitz||2026-12-31|Has expired: Depends on unsupported Qt5, no consumers left
+chinese/wordpress-zh_CN|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+security/pam_ssh_agent_auth||2026-12-31|Has expired: Abandonware. Consider security/pam_rssh or securit/pam_ssh_agent instead
+mail/phpmailer||2026-12-31|Has expired: Unsupported upstream even for security fixes, use phpmailer6 or 7
+devel/py-setuptools_scm7|devel/py-setuptools-scm8|2026-12-31|Has expired: Outdated, no more consumers.  Use devel/setuptools_scm8 instead
+emulators/virtualbox-ose-kmod-70|emulators/virtualbox-ose-kmod-72|2026-12-31|Has expired: Upstream EOL reaches on 2025-04-15, use emulators/virtualbox-ose-kmod-72 instead
+devel/arcanist-lib|devel/phorgeit-arcanist-lib|2026-12-31|Has expired: Discontinued, use devel/phorgeit-arcanist-lib instead
+emulators/virtualbox-ose|emulators/virtualbox-ose-72|2026-12-31|Has expired: Upstream EOL reaches on 2024-01-31, use emulators/virtualbox-ose-72 instead
+emulators/virtualbox-ose-70|emulators/virtualbox-ose-72|2026-12-31|Has expired: Upstream EOL reaches on 2025-04-15, use emulators/virtualbox-ose-72 instead
+emulators/virtualbox-ose-71|emulators/virtualbox-ose-72|2026-12-31|Has expired: Upstream EOL reaches on 2026-04-21, use emulators/virtualbox-ose-72 instead
+devel/py-tree-sitter-languages|textproc/py-tree-sitter-language-pack|2026-12-31|Has expired: Unmaintained by upstream. Use textproc/py-tree-sitter-language-pack instead
+x11/plasma6lts-kwayland-integration||2026-12-31|Has expired: Depends on unsupported Qt 5 and KF5
+editors/lazarus-qt5-devel||2026-12-31|Has expired: Depends on unsupported Qt5, no consumers left
+multimedia/baka-mplayer||2026-12-31|Has expired: Upstream remains only Qt5. Consider using multimedia/haruna as an alternative
+japanese/p5-WWW-2ch||2026-12-31|Has expired: Abandoned, the domain has been moved from 2ch.net to 5ch.io
+x11/plasma6-kwayland-integration||2026-12-31|Has expired: Depends on unsupported Qt 5 and KF5
+www/forgejo16|www/forgejo17|2026-12-31|Has expired: Unsupported, please switch to www/forgejo17
+net/l2tpd||2026-12-31|Has expired: Upstream project has retired and port is vulnerable since 2004
+russian/wordpress|www/wordpress|2026-12-31|Has expired: Localized tarballs are re-rolled upstream in place; use www/wordpress and let it download language packs
+misc/py-insightface||2026-12-31|Has expired: No longer used by any port in the tree
+net-mgmt/py-pyzabbix|net-mgmt/py-zabbix-utils|2026-12-31|Has expired: Superseded by the official net-mgmt/py-zabbix-utils
+textproc/kibana91||2026-12-31|Has expired: Support for 9.1.x has ended 03 Feb 2026 - use kibana94 or kibana95 instead
+textproc/py-pytkdocs|textproc/py-griffe|2026-12-31|Has expired: Upstream repo archived on 20th October 2026. Please use textproc/py-griffe instead
+www/py-django-pglocks|databases/py-django-pgware|2026-12-31|Has expired: Deprecated by upstream, the package functionality now lives in django-pgware. Please use databases/py-django-pgware instead
+x11/kf5-frameworks||2026-12-31|Removed, metaport for expired kf5 ports

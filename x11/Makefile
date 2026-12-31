@@ -193,7 +193,6 @@
     SUBDIR += keyboardcast
     SUBDIR += keynav
     SUBDIR += kf5-frameworkintegration
-    SUBDIR += kf5-frameworks
     SUBDIR += kf5-kactivities
     SUBDIR += kf5-kactivities-stats
     SUBDIR += kf5-kded
@@ -376,7 +375,6 @@
     SUBDIR += plasma6-kglobalacceld
     SUBDIR += plasma6-kscreen
     SUBDIR += plasma6-kwayland
-    SUBDIR += plasma6-kwayland-integration
     SUBDIR += plasma6-layer-shell-qt
     SUBDIR += plasma6-libkscreen
     SUBDIR += plasma6-libplasma
@@ -391,7 +389,6 @@
     SUBDIR += plasma6lts-kglobalacceld
     SUBDIR += plasma6lts-kscreen
     SUBDIR += plasma6lts-kwayland
-    SUBDIR += plasma6lts-kwayland-integration
     SUBDIR += plasma6lts-layer-shell-qt
     SUBDIR += plasma6lts-libkscreen
     SUBDIR += plasma6lts-libplasma
@@ -419,7 +416,6 @@
     SUBDIR += py-waypaper
     SUBDIR += py-xcffib
     SUBDIR += py-xdot
-    SUBDIR += qimageblitz
     SUBDIR += qt5-qev
     SUBDIR += qt5-x11extras
     SUBDIR += qterminal

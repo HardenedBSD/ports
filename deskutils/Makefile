@@ -175,7 +175,6 @@
     SUBDIR += lumina-textedit
     SUBDIR += lxqt-clip
     SUBDIR += lxqt-notificationd
-    SUBDIR += maliit-framework
     SUBDIR += mate-indicator-applet
     SUBDIR += mate-notification-daemon
     SUBDIR += mate-utils
@@ -208,6 +207,7 @@
     SUBDIR += phpicalendar
     SUBDIR += pim-data-exporter
     SUBDIR += pim-sieve-editor
+    SUBDIR += pinot
     SUBDIR += pipecolor
     SUBDIR += plan
     SUBDIR += plans

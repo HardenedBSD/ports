@@ -121,7 +121,6 @@
     SUBDIR += bchunk
     SUBDIR += beadm
     SUBDIR += beats8
-    SUBDIR += beats92
     SUBDIR += beats94
     SUBDIR += beats95
     SUBDIR += beats96
@@ -711,9 +710,6 @@
     SUBDIR += logrotate
     SUBDIR += logstalgia
     SUBDIR += logstash8
-    SUBDIR += logstash91
-    SUBDIR += logstash92
-    SUBDIR += logstash93
     SUBDIR += logstash94
     SUBDIR += logstash95
     SUBDIR += logstash96

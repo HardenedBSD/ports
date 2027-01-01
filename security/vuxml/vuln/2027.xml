@@ -1,0 +1,336 @@
+  <vuln vid="52cfc196-050a-11f2-bbbc-996418aff64a">
+    <topic>Bulwark -- session can stay in the browser after signing out</topic>
+    <affects>
+      <package>
+	<name>bulwark</name>
+	<range><ge>1.3.9</ge><lt>1.26.4</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The Bulwark project reports:</p>
+	<blockquote cite="https://github.com/bulwarkmail/webmail/security/advisories/GHSA-9f3f-3mqc-5476">
+	  <p>In two cases signing out showed the sign-in page but didn't
+	    remove the sign-in cookies from the browser. Opening Bulwark
+	    again could then sign an account in without a password, so the
+	    next person at the same computer could read and send mail.</p>
+	  <p>[...] On shared computers, also clear the browser's cookies for
+	    Bulwark's address once after the update. Signing out again isn't
+	    enough, because it can miss sign-ins that an earlier sign-out
+	    left behind.</p>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/bulwarkmail/webmail/security/advisories/GHSA-9f3f-3mqc-5476</url>
+      <url>https://github.com/bulwarkmail/webmail/releases/tag/1.26.4</url>
+    </references>
+    <dates>
+      <discovery>2026-12-31</discovery>
+      <entry>2026-12-31</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="e0a5aff2-04f5-11f2-8162-f5aa24712411">
+    <topic>Bulwark -- permanent deletion of messages in another account</topic>
+    <affects>
+      <package>
+	<name>bulwark</name>
+	<name>bulwark-lite</name>
+	<range><ge>1.3.0</ge><lt>1.26.4</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The Bulwark project reports:</p>
+	<blockquote cite="https://github.com/bulwarkmail/webmail/security/advisories/GHSA-7gm4-vcc5-rj8w">
+	  <p>If you use a shared mailbox or several accounts, saving or
+	    sending a draft could permanently delete a message in another
+	    account that has the same internal number. The webmail removes
+	    the previous version of a draft when it saves a new one, and in
+	    some cases it looked for it in the wrong account. The message
+	    doesn't go to the Trash, and nothing on the screen says so.</p>
+	  <p>A message that took long to load had a related fault [...]: if
+	    you opened a folder of another account before it was there, Move,
+	    Delete, Archive, Spam and the star could act on another message
+	    in that folder.</p>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/bulwarkmail/webmail/security/advisories/GHSA-7gm4-vcc5-rj8w</url>
+      <url>https://github.com/bulwarkmail/webmail/releases/tag/1.26.4</url>
+    </references>
+    <dates>
+      <discovery>2026-12-31</discovery>
+      <entry>2026-12-31</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="6099c39a-05f6-11f2-8fdd-3c7c3fba4204">
+    <topic>Gitea -- multiple vulnerabilities</topic>
+    <affects>
+	<package>
+	  <name>gitea</name>
+	  <range><lt>0.28.5</lt></range>
+	</package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>Gitea Project reports:</p>
+	<blockquote cite="https://blog.gitea.com/release-of-28.5.0/">
+	  <ul>
+	    <li>CVE-2026-21390: A mirror or migration address with a scheme but no host, such as
+		`http:/path`, passed the check that refuses local paths to regular users, and was
+		then used as a local path. A regular user could copy another user’s private repository
+		into their own account through a migration, and a push mirror sync could write LFS
+		objects to directories outside the LFS storage. Addresses without a host are now
+		refused, and an LFS endpoint that is a relative local path is ignored.</li>
+	    <li>CVE-2026-72504: Through the same host-less address, a push mirror’s LFS sync wrote
+		into the server’s file system, following symbolic links that a repository owner could
+		plant. A regular user could overwrite a git hook of their own repository and run
+		commands on the server as the Gitea system user.</li>
+	    <li>CVE-2026-78035: The Terraform state backend allowed reading a state to everyone who
+		could see its owner, so the state of public users and organizations, which usually
+		holds credentials, could be downloaded without signing in. Reading state now needs
+		actual package access to the owner, and `public-only` tokens no longer grant it.</li>
+	    <li>CVE-2026-154985: Blocking a user removed their collaborations in pages but skipped
+		every other page, so a blocked user who collaborated on more than 25 repositories
+		of the same owner kept access to some of them, private ones included. All relations
+		are now removed, as are the blocked user’s stars and watches on private repositories.</li>
+	    <li>CVE-2026-154311: The partial refresh of the Actions run list processed every run ID
+		in the request, repeats included, without a limit. One small anonymous request to a
+		public repository could cost about a minute of CPU. The refresh now takes at most
+		one page of distinct runs.</li>
+	    <li>CVE-2026-152618: The Actions job view read a step’s whole log once for every log
+		cursor in the request, without a limit. One small anonymous request to a public
+		repository could make the server allocate gigabytes of memory. Each step’s log
+		is now served at most once per request.</li>
+	    <li>CVE-2026-154288: An npm publish stored every entry of its `dist-tags`, in time
+		that grew quadratically with their number. A registered user could make the
+		server spend tens of seconds of CPU per small publish and block other writes
+		on SQLite. Publishes with more than 16 `dist-tags` are now rejected.</li>
+	    <li>CVE-2026-151447: The npm package page rendered the stored README and
+		`repository.directory` without a size limit. A user could publish a package
+		whose page made the server allocate gigabytes of memory on every view, anonymous
+		ones included. READMEs are now limited to 1 MiB and overlong directories are ignored.</li>
+	    <li>CVE-2026-150502: The NuGet v2 feed repeated a dependency group’s target framework
+		once per dependency in memory. A user could upload a small package that crashed the
+		server with an out-of-memory error on every anonymous listing of the feed. Such
+		packages are now rejected, and the feed caps the dependency string of stored ones.</li>
+	    <li>CVE-2026-120728: The Markdown footnote parser took quadratic time for some input,
+		so a user could post a comment that cost seconds of CPU on every view. Footnote
+		parsing is now linear.</li>
+	    <li>CVE-2026-142019: Code previews of permalinks in Markdown had no limit on their
+		number or size. A single anonymous markup request on an instance with a public
+		repository could exhaust the server’s memory. A document now expands at most
+		20 previews, each with limited source and output size.</li>
+	    <li>CVE-2026-154208: Commit subjects and bodies were rendered without a length limit,
+		once per row of the file list. A user who can push to a public repository could
+		store a small commit that made every anonymous view of the repository cost gigabytes
+		of memory or many seconds of CPU. Commit titles, bodies and notes now have display
+		size limits.</li>
+	    <li>CVE-2026-149192: The file render endpoint passed files of any size to renderers such
+		as the Jupyter notebook renderer, ignoring `MAX_DISPLAY_FILE_SIZE`. A user with push
+		access could commit a crafted notebook whose anonymous render requests exhausted the
+		server’s memory. The endpoint now refuses files above the limit, LFS files included.</li>
+	    <li>CVE-2026-155485: The package API (`/api/v1/packages/{owner}/{type}/{name}`) looked up the
+		requested package before checking access, and answered 403 for existing packages and 404
+		for missing ones. Any signed-in user could confirm the names and versions of packages of
+		private users and organizations. Callers without access now get the same answer either way.</li>
+	    <li>CVE-2026-154305: With “Dismiss stale approvals” or “Ignore stale approvals” enabled, a push
+		to a pull request that reverted changes of the target branch or dropped files from the
+		approved change did not mark approvals as stale, and an error in the comparison counted
+		as unchanged. A user with write access to the head branch could get unreviewed changes
+		merged into a protected branch with an earlier approval. Approvals now become stale
+		whenever a push changes what the pull request applies to the target branch, or when
+		that can’t be determined.</li>
+	    <li>CVE-2026-154986: Migrations and pull mirror settings resolved a local LFS endpoint,
+		checking whether the path exists, before checking the permission to import local paths.
+		Any user could use the different error messages to confirm that a path exists on the
+		server, such as the guessed name of another user’s private repository. The permission
+		is now checked first.</li>
+	    <li>CVE-2026-152179: The Debian package parser read every `control.tar` member of an upload,
+		each with its own size limit and decompressor. A user who can upload Debian packages
+		could make the server hold gigabytes of memory with one small upload. The parser is
+		replaced by an in-tree reader that stops after the first `control.tar` member.</li>
+	    <li>CVE-2026-155477: The single-use check for TOTP passcodes compared the passcode as
+		entered, while its validation ignored surrounding whitespace. An attacker who knows
+		a user’s password and has seen a passcode they just used could sign in by replaying
+		it with added whitespace. The passcode is now trimmed before both checks.</li>
+	    <li>CVE-2026-154261: The user settings API (`PATCH /api/v1/user/settings`) ignored the
+		`change_full_name` entry of `USER_DISABLED_FEATURES` and `EXTERNAL_USER_DISABLE_FEATURES`,
+		so users could change a full name the administrator meant to control. The API now answers
+		403 like the profile form.</li>
+	    <li>CVE-2026-154282: The package registry did not check whether an account was deactivated
+		or prohibited from signing in. A disabled site admin kept read, publish and delete
+		access to all packages with an existing token or password. Such accounts are now
+		rejected with 401.</li>
+	    <li>CVE-2026-154316: An Actions job token could read and publish packages under the
+		reserved `gitea-actions` owner. A user who can run a workflow could store packages
+		there that could not be deleted and broke the site admin package list, and every job
+		on the instance could read and replace them. System users now own no packages.</li>
+	    <li>CVE-2026-154332: Under the Collaborator and Collaborator+Committer trust models,
+		SSH-signed commits skipped the collaborator check, so commits signed by a user who
+		is not a collaborator were shown as trusted. The check now runs for every key type.</li>
+	  </ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <cvename>CVE-2026-21390</cvename>
+      <cvename>CVE-2026-72504</cvename>
+      <cvename>CVE-2026-78035</cvename>
+      <cvename>CVE-2026-154985</cvename>
+      <cvename>CVE-2026-154311</cvename>
+      <cvename>CVE-2026-152618</cvename>
+      <cvename>CVE-2026-154288</cvename>
+      <cvename>CVE-2026-151447</cvename>
+      <cvename>CVE-2026-150502</cvename>
+      <cvename>CVE-2026-120728</cvename>
+      <cvename>CVE-2026-142019</cvename>
+      <cvename>CVE-2026-154208</cvename>
+      <cvename>CVE-2026-149192</cvename>
+      <cvename>CVE-2026-155485</cvename>
+      <cvename>CVE-2026-154305</cvename>
+      <cvename>CVE-2026-154986</cvename>
+      <cvename>CVE-2026-152179</cvename>
+      <cvename>CVE-2026-155477</cvename>
+      <cvename>CVE-2026-154261</cvename>
+      <cvename>CVE-2026-154282</cvename>
+      <cvename>CVE-2026-154316</cvename>
+      <cvename>CVE-2026-154332</cvename>
+      <url>https://blog.gitea.com/release-of-28.5.0/</url>
+    </references>
+    <dates>
+      <discovery>2026-12-17</discovery>
+      <entry>2027-01-01</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="9390e82f-33d2-4b26-a526-dd2bd8f09108">
+    <topic>seaweedfs -- Multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>seaweedfs</name>
+	<range><lt>4.49</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The SeaweedFS project reports:</p>
+	<blockquote cite="https://github.com/seaweedfs/seaweedfs/security/advisories">
+	  <ul>
+	    <li>Unauthenticated SSRF via unguarded remote-storage callers in
+	    filer and S3 gateway</li>
+	    <li>Stored Seaweed-X-Amz-Version-Id header enables cross-tenant
+	    filer path traversal in the S3 gateway</li>
+	    <li>Authorization bypass via the filer ?proxyChunkId= branch
+	    dispatching ahead of the JWT gate, enabling unauthenticated
+	    chunk read and deletion</li>
+	    <li>weed admin HTTP server exposes all write operations
+	    unauthenticated by default (CWE-306)</li>
+	    <li>Unauthenticated S3 IAM-cache gRPC service allows credential
+	    injection and full S3 admin takeover</li>
+	    <li>iam:CreateServiceAccount accepts arbitrary ParentUser - one
+	    IAM grant mints credentials that authenticate as any user,
+	    including admin</li>
+	    <li>aws:SourceIp policy condition is spoofable via
+	    X-Forwarded-For/X-Real-Ip behind any private-looking peer</li>
+	    <li>Unauthenticated LifecycleDelete on SeaweedFS S3 internal
+	    gRPC port allows cross-bucket object/version deletion</li>
+	    <li>STS temporary credentials are recoverable from the session
+	    token</li>
+	    <li>Unauthenticated admin access to the S3 Tables, Iceberg and
+	    Lance APIs</li>
+	    <li>Ambiguous S3 subresource query lets a bucket tagger replace
+	    the bucket policy</li>
+	    <li>S3 Tables MetadataLocation can recursively delete another
+	    tenant table</li>
+	    <li>DeleteBucket ignores Object Lock on directory-marker
+	    keys</li>
+	    <li>Unauthenticated SSRF via non-s3 S3-compatible RemoteConf
+	    types bypasses the FetchAndWriteNeedle endpoint guard</li>
+	    <li>Read-only Admin users can retrieve live S3 credentials</li>
+	    <li>Unsupported S3 bucket-policy conditions make Allow
+	    statements unconditional</li>
+	    <li>Cross-tenant filer write in SeaweedFS S3Tables/Iceberg REST
+	    gateways via stored metadataLocation (path traversal)</li>
+	    <li>Unauthenticated SSRF in SeaweedFS filer lazy-remote
+	    fetch/list/delete via unguarded GetRemoteStorage</li>
+	    <li>Unauthenticated admin worker/plugin gRPC control plane binds
+	    all interfaces ignoring -ip</li>
+	    <li>Unauthenticated SSRF port oracle and remote crash via
+	    unvalidated source address in volume server copy/tail gRPC
+	    handlers</li>
+	    <li>S3 bucket-quota permission can authorize bucket-policy
+	    modification</li>
+	    <li>S3 gateway gRPC port exposes the IAM and lifecycle admin
+	    services without authentication when no filer signing key is
+	    configured, allowing anyone with network access to add an admin
+	    identity</li>
+	    <li>Residual authorization bypass after CVE-2026-55873 fix in
+	    Iceberg stage-create</li>
+	    <li>Trailing-slash S3 marker objects bypass COMPLIANCE
+	    retention</li>
+	    <li>Presigned S3 URLs can be retargeted across virtual-host
+	    buckets through X-Forwarded-Host</li>
+	    <li>S3 query-routing mismatch lets ownership-controls
+	    authorization disclose object inventory</li>
+	    <li>S3 bucket-policy Allow overrides an authenticated identity's
+	    explicit Deny</li>
+	    <li>Low-privileged S3 user can determine existence of other
+	    tenants' S3Tables buckets via a 403 vs 404 oracle</li>
+	    <li>SeaweedFS: Anonymous ListObjectsV2 bypasses an explicit
+	    bucket-policy s3:ListBucket Deny on ACL public-read buckets</li>
+	    <li>S3 gateway applies response header overrides
+	    (response-content-type, response-content-disposition) to
+	    anonymous requests, enabling stored XSS on publicly readable
+	    buckets</li>
+	    <li>S3: object-scoped Write grant can change bucket
+	    configuration via the prefix query parameter</li>
+	    <li>STS AssumeRoleWithWebIdentity ignores trust policies when
+	    policy.defaultEffect is Allow</li>
+	  </ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-cw34-7fm4-63g6</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-pxfv-j39p-qh4j</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-88vg-f4wx-grq3</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-m3m8-mrgq-hf9h</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-mv76-wx4x-68pm</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-f6rh-hw92-h9rx</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-47fc-cj9r-ghpm</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-jq8h-9mjh-xv8f</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-p983-2j86-34vj</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-25hp-4mw7-9c75</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-mgv5-vf6w-3h85</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-rmcc-687m-xw78</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-whp2-qr7v-7cf3</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-8wr4-8f39-p7x2</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-349h-hpcp-79p3</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-3gh2-ggc9-c8g8</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-f67h-6jph-8899</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-45g7-696c-frm3</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-3qr2-qw48-cj6q</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-qpcw-w62h-6qfr</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-rrpr-xm76-ww37</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-g96f-g546-47xf</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-h7gx-hhq2-v3v7</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-4xpw-jvwx-h5g7</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-f9c3-24w9-cr8p</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-vpg5-4fc4-2h8x</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-xxc3-72qf-3g5r</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-f27v-hgj3-g9xg</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-gj67-56w2-rfr3</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-54j8-2gxc-wr9h</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-8rrx-349w-6396</url>
+      <url>https://github.com/seaweedfs/seaweedfs/security/advisories/GHSA-5vhw-52xr-8x4j</url>
+    </references>
+    <dates>
+      <discovery>2026-11-09</discovery>
+      <entry>2027-01-01</entry>
+    </dates>
+  </vuln>

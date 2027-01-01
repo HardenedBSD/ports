@@ -5946,6 +5946,7 @@
     SUBDIR += py-pytest-arraydiff
     SUBDIR += py-pytest-asyncio
     SUBDIR += py-pytest-azurepipelines
+    SUBDIR += py-pytest-base-url
     SUBDIR += py-pytest-benchmark
     SUBDIR += py-pytest-black
     SUBDIR += py-pytest-black-multipy
@@ -5997,6 +5998,7 @@
     SUBDIR += py-pytest-nunit
     SUBDIR += py-pytest-order
     SUBDIR += py-pytest-parallel
+    SUBDIR += py-pytest-playwright
     SUBDIR += py-pytest-plus
     SUBDIR += py-pytest-postgresql
     SUBDIR += py-pytest-pretty

@@ -225,6 +225,7 @@
     SUBDIR += freeunit
     SUBDIR += freeunit-php
     SUBDIR += freeunit-python
+    SUBDIR += freshrss
     SUBDIR += fswiki
     SUBDIR += fusionpbx
     SUBDIR += g-cows

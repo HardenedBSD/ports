@@ -54,17 +54,6 @@
     SUBDIR += itk
     SUBDIR += iwidgets
     SUBDIR += kddockwidgets
-    SUBDIR += kf5-attica
-    SUBDIR += kf5-kcompletion
-    SUBDIR += kf5-kconfigwidgets
-    SUBDIR += kf5-kdesignerplugin
-    SUBDIR += kf5-kguiaddons
-    SUBDIR += kf5-kirigami2
-    SUBDIR += kf5-kitemviews
-    SUBDIR += kf5-kjobwidgets
-    SUBDIR += kf5-ktextwidgets
-    SUBDIR += kf5-kwidgetsaddons
-    SUBDIR += kf5-kxmlgui
     SUBDIR += kf6-attica
     SUBDIR += kf6-kcompletion
     SUBDIR += kf6-kconfigwidgets
@@ -212,7 +201,6 @@
     SUBDIR += qt5-uiplugin
     SUBDIR += qt5-virtualkeyboard
     SUBDIR += qt5-widgets
-    SUBDIR += qt5pas
     SUBDIR += qt6-canvaspainter
     SUBDIR += qt6-charts
     SUBDIR += qt6-datavis3d

@@ -275,7 +275,6 @@
     SUBDIR += keyprint
     SUBDIR += keysmith
     SUBDIR += keyward
-    SUBDIR += kf5-kdesu
     SUBDIR += kf6-kdesu
     SUBDIR += kgpg
     SUBDIR += klee
@@ -449,6 +448,7 @@
     SUBDIR += op
     SUBDIR += open-vulnerability-cli
     SUBDIR += openbao
+    SUBDIR += openbao-plugin-auth-github
     SUBDIR += openbsm
     SUBDIR += openca-ocspd
     SUBDIR += openconnect

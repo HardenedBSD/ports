@@ -1,6 +1,6 @@
 PORTNAME=	coccinella
 PORTVERSION=	0.96.20
-PORTREVISION=	2
+PORTREVISION=	3
 CATEGORIES=	net-im tk
 MASTER_SITES=	SF
 DISTNAME=	Coccinella-${PORTVERSION}Src
@@ -13,7 +13,7 @@ LICENSE=	GPLv3
 LICENSE_FILE=	${WRKSRC}/COPYING.txt
 
 RUN_DEPENDS=	snack>=0:audio/snack \
-		tcltls>=0:devel/tcltls \
+		tcl${TCL_VER:R}-tcltls>=0:devel/tcltls@tcl${TCL_VER:R} \
 		tkpng>=0:graphics/tkpng \
 		tktray>=0:x11-toolkits/tktray \
 		tktreectrl>=0:x11-toolkits/tktreectrl

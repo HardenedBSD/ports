@@ -329,9 +329,7 @@
     SUBDIR += py-torchcodec
     SUBDIR += py-trakit
     SUBDIR += py-ustreamer
-    SUBDIR += qmmp-plugin-pack-qt5
     SUBDIR += qmmp-plugin-pack-qt6
-    SUBDIR += qmmp-qt5
     SUBDIR += qmmp-qt6
     SUBDIR += qpwgraph
     SUBDIR += qt5-multimedia

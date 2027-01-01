@@ -115,7 +115,6 @@
     SUBDIR += charls
     SUBDIR += cimg
     SUBDIR += clang-uml
-    SUBDIR += cloudcompare
     SUBDIR += clutter
     SUBDIR += clutter-gtk3
     SUBDIR += cluttermm
@@ -168,7 +167,6 @@
     SUBDIR += drm-kmod
     SUBDIR += drm-latest-kmod
     SUBDIR += drm_info
-    SUBDIR += dspdfviewer
     SUBDIR += dssim
     SUBDIR += duhdraw
     SUBDIR += durdraw
@@ -224,9 +222,7 @@
     SUBDIR += fortytwo
     SUBDIR += fotocx
     SUBDIR += founts
-    SUBDIR += fracplanet
     SUBDIR += fractgen
-    SUBDIR += fraqtive
     SUBDIR += freeglut
     SUBDIR += freehep-graphics2d
     SUBDIR += freehep-graphicsbase
@@ -431,7 +427,6 @@
     SUBDIR += khronos-texture
     SUBDIR += kimageannotator
     SUBDIR += kimagemapeditor
-    SUBDIR += klatexformula
     SUBDIR += kludge3d
     SUBDIR += kmscube
     SUBDIR += knotter
@@ -890,7 +885,6 @@
     SUBDIR += poppler
     SUBDIR += poppler-data
     SUBDIR += poppler-glib
-    SUBDIR += poppler-qt5
     SUBDIR += poppler-qt6
     SUBDIR += poppler-utils
     SUBDIR += poselib
@@ -1055,7 +1049,6 @@
     SUBDIR += py-pyrsgis
     SUBDIR += py-pytesseract
     SUBDIR += py-python-barcode
-    SUBDIR += py-python-poppler-qt5
     SUBDIR += py-pyvips
     SUBDIR += py-pyvista
     SUBDIR += py-pyvista-validation
@@ -1274,7 +1267,6 @@
     SUBDIR += tif22pnm
     SUBDIR += tiff
     SUBDIR += tifmerge
-    SUBDIR += tikzit
     SUBDIR += tiled
     SUBDIR += timeless
     SUBDIR += timg

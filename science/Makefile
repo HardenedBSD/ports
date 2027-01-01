@@ -179,7 +179,6 @@
     SUBDIR += m-aneos
     SUBDIR += madness
     SUBDIR += maeparser
-    SUBDIR += massxpert
     SUBDIR += mbdyn
     SUBDIR += mcpl
     SUBDIR += mcstas
@@ -288,7 +287,6 @@
     SUBDIR += polytope
     SUBDIR += precice
     SUBDIR += psi4
-    SUBDIR += pulseview
     SUBDIR += py-GPy
     SUBDIR += py-GPyOpt
     SUBDIR += py-HepMC3

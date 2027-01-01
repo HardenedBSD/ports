@@ -981,11 +981,6 @@
     SUBDIR += patchelf
     SUBDIR += pax-utils
     SUBDIR += pbimaker
-<<<<<<< HEAD
-    SUBDIR += pc-networkmanager
-    SUBDIR += pc-sysinstall
-=======
->>>>>>> rad/freebsd/main
     SUBDIR += pcapfix
     SUBDIR += pciutils
     SUBDIR += pcpustat
